@@ -9,9 +9,9 @@
 | **Responsable del informe** | TE KEHILOR ESTIC MARTÍNEZ PATIÑO – Jefe del Grupo de Desarrollo de Software |
 | **Destinatario** | Área de Talento Humano e instancias de cierre de la evaluación del desempeño. Para conocimiento y eventual aval del mando superior: Jefatura OFTIC y Dirección General de la Policía Nacional |
 | **Vigencia evaluada** | 2026 |
-| **Asunto** | Solicitud formal y sustento técnico para la valoración de una calificación de 1.250 puntos, por encima del cierre ordinario de 1.200 puntos, para los 25 funcionarios de GUSOF relacionados |
+| **Asunto** | Solicitud formal y sustento técnico para la valoración de una calificación de 1.250 puntos, por encima del cierre ordinario de 1.200 puntos, para los 27 funcionarios de GUSOF relacionados |
 | **Fecha de emisión** | Se asigna al momento de la firma (versión consolidada el 17 de diciembre de 2026) |
-| **Fuente de información** | Insumos de la carpeta `insumos por sistema` (15 documentos, 18 soluciones tecnológicas, 24 imágenes de evidencia). Para la valoración económica, referencias públicas de tarifas de mercado (sección 3) |
+| **Fuente de información** | Insumos de la carpeta `insumos por sistema` (17 documentos, 20 soluciones tecnológicas, 24 imágenes de evidencia). Para la valoración económica, referencias públicas de tarifas de mercado (sección 3) |
 | **Manejo de la información** | Documento de uso interno: relaciona a funcionarios por grado y nombre. En las imágenes se pixelaron los datos personales de terceros (ver Anexo A.3) |
 
 **Convención de grados utilizada en el documento** (tal como aparecen abreviados en los insumos): MY – Mayor; TE – Teniente; IJ – Intendente Jefe; IT – Intendente; SI – Subintendente; PT – Patrullero.
@@ -37,17 +37,18 @@
 
 Este informe presenta, con base en evidencia documental y visual, los resultados del Grupo de Desarrollo de Software (GUSOF) de la OFTIC durante la vigencia 2026. Con ellos se sustenta la solicitud de una **valoración de calificación excepcional** para los funcionarios que construyeron esos resultados. El documento no se limita a enumerar tareas cumplidas: muestra cómo el trabajo de un grupo interno de ingeniería de software se tradujo en capacidades nuevas y medibles para la operación policial, la gestión administrativa y el bienestar del personal.
 
-GUSOF funciona como la **fábrica interna de soluciones tecnológicas** de la Policía Nacional. Con personal uniformado propio, diseña, construye, integra, despliega y sostiene sistemas de información que responden a necesidades misionales concretas. Durante 2026 esta capacidad se materializó en **18 soluciones tecnológicas**, agrupadas en 15 frentes de trabajo, con beneficio para direcciones, oficinas y unidades de todo el país. Entre los resultados más representativos se destacan:
+GUSOF funciona como la **fábrica interna de soluciones tecnológicas** de la Policía Nacional. Con personal uniformado propio, diseña, construye, integra, despliega y sostiene sistemas de información que responden a necesidades misionales concretas. Durante 2026 esta capacidad se materializó en **20 soluciones tecnológicas**, agrupadas en 17 frentes de trabajo, con beneficio para direcciones, oficinas y unidades de todo el país. Entre los resultados más representativos se destacan:
 
-- **Seguridad electoral:** el Sistema de Información Plan Democracia (SIPDE) apoyó en las elecciones presidenciales de 2026 la gestión de **13.489 puestos de votación** y el despliegue de **59.404 funcionarios policiales** en las ocho regiones de Policía, los 32 departamentos, el Distrito Capital y los **1.103 municipios** del país.
+- **Interoperabilidad con el Estado:** la Plataforma de Interoperabilidad de la Policía Nacional (PIP), que orquesta las integraciones de los sistemas institucionales con sistemas externos, incorporó en 2026 integraciones con la Registraduría Nacional del Estado Civil, el Departamento Administrativo de la Función Pública (DAFP) y el Ministerio de Minas y Energía. Los servicios de validación para el DAFP registran **más de 600.000 peticiones**.
+- **Seguridad electoral:** el Sistema de Información Plan Democracia (SIPDE) apoyó en las elecciones presidenciales de 2026 la gestión de **13.489 puestos de votación** y el despliegue de **59.404 funcionarios policiales** en las ocho regiones de Policía, los 32 departamentos, el Distrito Capital y los **1.103 municipios** del país. La aplicación móvil AppPol complementó ese dispositivo con un módulo electoral integrado con SIPDE, con pruebas certificadas el 18/06/2026, tres días antes de los comicios.
 - **Información misional:** el SIEDCO, que administra **más de 40 millones de registros históricos** desde 2003, migró de una plataforma con más de 23 años de antigüedad tecnológica a una arquitectura moderna. En la misma plataforma se consolidaron cinco sistemas (SIDENCO, SITIES, SIPSE, SIEVI y SIEDCO).
 - **Planeación y control del servicio de policía:** GESPO tuvo entregas funcionales en abril, junio, julio, noviembre y diciembre de 2026, y su plan de modernización (12 módulos y componentes) alcanzó un 68 % de avance. Las mejoras incluyen inteligencia geoespacial para focalizar el servicio por turno y la reducción del procesamiento de minutas de más de 30 segundos a centésimas de segundo.
 - **Puestas en producción con fecha verificable:** la nueva versión de IRIS-P1 entró en producción el 15 de noviembre de 2026; SIPOR, en noviembre de 2026 (control de cambios DITAH-2026-3394); y SIGEV, en septiembre de 2026.
 - **Seguridad de la información:** se implementó autenticación de doble factor en el Portal de Servicios Internos (PSI), primer sistema en incorporarla a través de la pasarela de Identificación Policial Digital (IPD). El mismo mecanismo se extendió a IRIS-P1 y SICOE.
-- **Valor económico:** si la Institución hubiera contratado con una casa de desarrollo de software externa el esfuerzo de ingeniería que GUSOF invirtió en 2026, con un año de soporte incluido, el costo estimado sería de **cerca de 7.200 millones de pesos**. Al hacerse con personal propio, ese valor corresponde a un costo de contratación que la Institución evitó (sección 3).
+- **Valor económico:** si la Institución hubiera contratado con una casa de desarrollo de software externa el esfuerzo de ingeniería que GUSOF invirtió en 2026, con un año de soporte incluido, el costo estimado sería de **7.776 millones de pesos**. Al hacerse con personal propio, ese valor corresponde a un costo de contratación que la Institución evitó (sección 3).
 - **Autonomía tecnológica:** SIPLA reemplaza las funcionalidades de una plataforma comercial que quedó sin soporte. SIGAS se construyó desde cero, sin contratación externa ni licenciamiento, en 2 meses frente a los 7 previstos. SIPAZ quedó registrado como software a nombre de la Policía Nacional.
 
-En condiciones ordinarias, el cumplimiento del deber sin novedades negativas conduce a un cierre anual de **1.200 puntos**. Los resultados que aquí se documentan superan ese estándar. Son productos de alcance nacional o estratégico, de alta complejidad técnica, que modernizan sistemas misionales, reducen la dependencia de proveedores externos y fortalecen la seguridad de la información. Además, buena parte de ellos se construyó con equipos de una o dos personas. Por estas razones se solicita, de forma respetuosa, una calificación de **1.250 puntos** para los 25 funcionarios relacionados, según se formaliza en la sección 6.
+En condiciones ordinarias, el cumplimiento del deber sin novedades negativas conduce a un cierre anual de **1.200 puntos**. Los resultados que aquí se documentan superan ese estándar. Son productos de alcance nacional o estratégico, de alta complejidad técnica, que modernizan sistemas misionales, reducen la dependencia de proveedores externos y fortalecen la seguridad de la información. Además, buena parte de ellos se construyó con equipos de una o dos personas. Por estas razones se solicita, de forma respetuosa, una calificación de **1.250 puntos** para los 27 funcionarios relacionados, según se formaliza en la sección 6.
 
 ---
 
@@ -59,26 +60,28 @@ En condiciones ordinarias, el cumplimiento del deber sin novedades negativas con
 
 | # | Sistema / solución | Propósito y proceso impactado | Dependencia beneficiaria (según insumo) | Estado según insumo | Integrantes | Evidencia |
 |---|---|---|---|---|---|---|
-| 1 | **SIPDE** – Sistema de Información Plan Democracia | Planeación, coordinación y supervisión del servicio de policía en procesos electorales | Servicio de policía a nivel nacional (8 regiones de Policía) | En operación: utilizado en las elecciones presidenciales de 2026 | 1 | Fig. 1 |
-| 2 | **GESPO** – Sistema de Gestión del Servicio de Policía | Planeación, supervisión y control del servicio en estaciones, CAI, comandos metropolitanos y departamentos | Estaciones, CAI, comandos metropolitanos, departamentos de Policía y direcciones operativas | Entregas funcionales en abril, junio, julio, noviembre y diciembre de 2026; 68 % de avance del plan de modernización | 1 | Figs. 2 a 7 |
-| 3 | **SIEDCO** – Sistema de Información Estadístico, Delincuencial, Contravencional y Operativo | Consolidación de la información delictiva, operativa y contravencional | Institucional, con la OFTIC como responsable de la plataforma | Modernización implementada (fecha de salida a producción no consta) | 1 | Sin imagen en el insumo |
-| 4 | **IRIS-P1** – Instrumento de Recolección de Información para el Servicio de Policía | Recolección y gestión de información; control de gestión con tableros y mapas | Sistemas de inteligencia de la institución | Nueva versión en producción desde el 15 de noviembre de 2026 | 1 | Figs. 8 y 9 |
-| 5 | **SECAD** – Sistema de Seguimiento y Control de Atención de Casos | Atención de casos y requerimientos ciudadanos; geolocalización de llamadas | Antioquia, Cundinamarca y Bogotá D.C. | Integraciones ejecutadas (fecha no consta) | 3 | Sin imagen en el insumo |
-| 6 | **PPL** – Sistema de Información de Registro y Control de Personas Privadas de la Libertad | Registro, movimientos y control de personas privadas de la libertad; seguimiento de la ocupación de CDT y estaciones | Unidades policiales a nivel nacional | Implementado y desplegado a nivel nacional (fecha no consta) | 1 | Fig. 10 |
-| 7 | **SIPAZ** – Sistema de Información para la Edificación de la Paz (fase 2) | Gestión, control y seguimiento de la misión institucional en construcción de paz | UNIPEP | Segunda fase desarrollada; la pantalla de acceso registra "© 2026 · SIPAZ Versión 2" | 2 | Figs. 11 y 12 |
-| 8 | **SINAR** – Sistema de Información de Administración de Recursos | Control y trazabilidad de vehículos, intendencia, armamento, inmuebles y pólizas | Dirección Logística y Financiera y unidades policiales | Implementado según el insumo (fecha no consta) | 7 (según tabla en imagen) | Figs. 13 a 15 |
-| 9 | **SIGAS** – Sistema de Información para la Gestión y Administración de Servicios | Gestión de contratos, autorizaciones y recepción de servicios de alojamiento y alimentación | DIRAN – Área de Intervención de Cultivos Ilícitos (ARINT) | Desarrollo culminado; en pruebas finales de calidad y seguridad; pendiente de puesta en producción | 3 identificados (el insumo menciona 4) | Figs. 16 y 17 |
-| 10 | **SIPLA** – Sistema de Información de Planeación | Sistematización de los procesos de la Oficina de Planeación; reemplazo de SUITE VISIÓN EMPRESARIAL | Oficina de Planeación | Diseñado y desarrollado (el estado de producción no consta) | 1 | Fig. 18 |
-| 11 | **Plantilla institucional de desarrollo de software** (Angular 21 / .NET 10) | Estandarización y aceleración del desarrollo de software institucional | GUSOF / OFTIC y los futuros sistemas institucionales | Creada (el nivel de adopción no consta) | 4 | Sin imagen propia |
-| 12 | **SISGE** – Sistema de la Secretaría General (módulo de Archivo General) | Diagnóstico Integral de Archivos de 116 unidades policiales | Secretaría General | Desarrollado (fecha de producción no consta) | 4 | Fig. 19 |
-| 13 | **SICOE** – Sistema de gestión de comunicaciones institucionales | Gestión digital de las comunicaciones institucionales | Oficina de Comunicaciones Estratégicas | Desarrollado (fecha de producción no consta) | 4 | Fig. 20 |
-| 14 | **SIPOR** – Sistema de Información para Profesionales Oficiales de la Reserva | Administración, seguimiento y evaluación de los Profesionales Oficiales de la Reserva | Gestión del talento humano (control de cambios DITAH) | En producción desde noviembre de 2026 (DITAH-2026-3394); https://sipor.policia.gov.co/ | 1 | Sin imagen en el insumo |
-| 15 | **SIBIE** – Sistema de Información de Bienestar Social y Familia (módulo de Turismo y Recreación) | Reservas, pagos y gestión de centros vacacionales para el personal y sus familias | Dirección de Bienestar Social | Módulo en producción (fecha no consta) | 1 | Fig. 21 |
-| 16 | **PSI** – Portal de Servicios Internos (2FA y módulo EVA) | Control de acceso con doble factor; Evaluación del Desempeño Policial | Usuarios institucionales del PSI | Doble factor y mejoras de EVA implementados (fecha no consta) | 2 | Fig. 22 |
-| 17 | **SIGEV** – Sistema de Gestión de Eventos | Planificación, inscripción, asistencia, encuestas y certificación de eventos institucionales | Todas las unidades; usado por OFTIC, DIEPO y OFPLA | En producción desde septiembre de 2026 | 1 | Fig. 23 |
-| 18 | **Módulo de Registro de Visitantes** (reemplazo de SICOVI) | Control de acceso de visitantes, vehículos, elementos y armamento a las instalaciones | Todas las unidades de la Policía Nacional | Desarrollado; uso nacional previsto (fecha de producción no consta) | 1 | Fig. 24 |
+| 1 | **PIP** – Plataforma de Interoperabilidad de la Policía Nacional | Orquestación de las integraciones de los sistemas institucionales con sistemas y entidades externas mediante servicios API REST | Inteligencia, investigación criminal, incorporación, zonas de atención, POLFA y Tránsito; entidades del Estado (Registraduría, DAFP, Ministerio de Minas y Energía) | En operación: más de 600.000 peticiones a los servicios de validación para el DAFP (fecha de puesta en servicio de cada integración no consta) | 2 | Sin imagen en el insumo |
+| 2 | **SIPDE** – Sistema de Información Plan Democracia | Planeación, coordinación y supervisión del servicio de policía en procesos electorales | Servicio de policía a nivel nacional (8 regiones de Policía) | En operación: utilizado en las elecciones presidenciales de 2026 | 1 | Fig. 1 |
+| 3 | **AppPol** – Aplicación Móvil de Policía y su API REST | Procedimientos policiales en terreno: consultas, reportes, medidas de protección y alertas | Personal policial a nivel nacional; PMU del dispositivo electoral | Plan del primer semestre de 2026 cumplido al 100 %: Alerta Rosa (29/05/2026), Plan Democracia y Voto Seguro (18/06/2026), seguridad (19/06/2026) | 4 | Sin imagen en el insumo |
+| 4 | **GESPO** – Sistema de Gestión del Servicio de Policía | Planeación, supervisión y control del servicio en estaciones, CAI, comandos metropolitanos y departamentos | Estaciones, CAI, comandos metropolitanos, departamentos de Policía y direcciones operativas | Entregas funcionales en abril, junio, julio, noviembre y diciembre de 2026; 68 % de avance del plan de modernización | 1 | Figs. 2 a 7 |
+| 5 | **SIEDCO** – Sistema de Información Estadístico, Delincuencial, Contravencional y Operativo | Consolidación de la información delictiva, operativa y contravencional | Institucional, con la OFTIC como responsable de la plataforma | Modernización implementada (fecha de salida a producción no consta) | 1 | Sin imagen en el insumo |
+| 6 | **IRIS-P1** – Instrumento de Recolección de Información para el Servicio de Policía | Recolección y gestión de información; control de gestión con tableros y mapas | Sistemas de inteligencia de la institución | Nueva versión en producción desde el 15 de noviembre de 2026 | 1 | Figs. 8 y 9 |
+| 7 | **SECAD** – Sistema de Seguimiento y Control de Atención de Casos | Atención de casos y requerimientos ciudadanos; geolocalización de llamadas | Antioquia, Cundinamarca y Bogotá D.C. | Integraciones ejecutadas (fecha no consta) | 3 | Sin imagen en el insumo |
+| 8 | **PPL** – Sistema de Información de Registro y Control de Personas Privadas de la Libertad | Registro, movimientos y control de personas privadas de la libertad; seguimiento de la ocupación de CDT y estaciones | Unidades policiales a nivel nacional | Implementado y desplegado a nivel nacional (fecha no consta) | 1 | Fig. 10 |
+| 9 | **SIPAZ** – Sistema de Información para la Edificación de la Paz (fase 2) | Gestión, control y seguimiento de la misión institucional en construcción de paz | UNIPEP | Segunda fase desarrollada; la pantalla de acceso registra "© 2026 · SIPAZ Versión 2" | 2 | Figs. 11 y 12 |
+| 10 | **SINAR** – Sistema de Información de Administración de Recursos | Control y trazabilidad de vehículos, intendencia, armamento, inmuebles y pólizas | Dirección Logística y Financiera y unidades policiales | Implementado según el insumo (fecha no consta) | 7 (según tabla en imagen) | Figs. 13 a 15 |
+| 11 | **SIGAS** – Sistema de Información para la Gestión y Administración de Servicios | Gestión de contratos, autorizaciones y recepción de servicios de alojamiento y alimentación | DIRAN – Área de Intervención de Cultivos Ilícitos (ARINT) | Desarrollo culminado; en pruebas finales de calidad y seguridad; pendiente de puesta en producción | 3 identificados (el insumo menciona 4) | Figs. 16 y 17 |
+| 12 | **SIPLA** – Sistema de Información de Planeación | Sistematización de los procesos de la Oficina de Planeación; reemplazo de SUITE VISIÓN EMPRESARIAL | Oficina de Planeación | Diseñado y desarrollado (el estado de producción no consta) | 1 | Fig. 18 |
+| 13 | **Plantilla institucional de desarrollo de software** (Angular 21 / .NET 10) | Estandarización y aceleración del desarrollo de software institucional | GUSOF / OFTIC y los futuros sistemas institucionales | Creada (el nivel de adopción no consta) | 4 | Sin imagen propia |
+| 14 | **SISGE** – Sistema de la Secretaría General (módulo de Archivo General) | Diagnóstico Integral de Archivos de 116 unidades policiales | Secretaría General | Desarrollado (fecha de producción no consta) | 4 | Fig. 19 |
+| 15 | **SICOE** – Sistema de gestión de comunicaciones institucionales | Gestión digital de las comunicaciones institucionales | Oficina de Comunicaciones Estratégicas | Desarrollado (fecha de producción no consta) | 4 | Fig. 20 |
+| 16 | **SIPOR** – Sistema de Información para Profesionales Oficiales de la Reserva | Administración, seguimiento y evaluación de los Profesionales Oficiales de la Reserva | Gestión del talento humano (control de cambios DITAH) | En producción desde noviembre de 2026 (DITAH-2026-3394); https://sipor.policia.gov.co/ | 1 | Sin imagen en el insumo |
+| 17 | **SIBIE** – Sistema de Información de Bienestar Social y Familia (módulo de Turismo y Recreación) | Reservas, pagos y gestión de centros vacacionales para el personal y sus familias | Dirección de Bienestar Social | Módulo en producción (fecha no consta) | 1 | Fig. 21 |
+| 18 | **PSI** – Portal de Servicios Internos (2FA y módulo EVA) | Control de acceso con doble factor; Evaluación del Desempeño Policial | Usuarios institucionales del PSI | Doble factor y mejoras de EVA implementados (fecha no consta) | 2 | Fig. 22 |
+| 19 | **SIGEV** – Sistema de Gestión de Eventos | Planificación, inscripción, asistencia, encuestas y certificación de eventos institucionales | Todas las unidades; usado por OFTIC, DIEPO y OFPLA | En producción desde septiembre de 2026 | 1 | Fig. 23 |
+| 20 | **Módulo de Registro de Visitantes** (reemplazo de SICOVI) | Control de acceso de visitantes, vehículos, elementos y armamento a las instalaciones | Todas las unidades de la Policía Nacional | Desarrollado; uso nacional previsto (fecha de producción no consta) | 1 | Fig. 24 |
 
-**Totales:** 18 soluciones, 15 frentes de trabajo, 25 funcionarios únicos identificados, 39 participaciones por solución y 24 imágenes de evidencia.
+**Totales:** 20 soluciones, 17 frentes de trabajo, 27 funcionarios únicos identificados, 45 participaciones por solución y 24 imágenes de evidencia.
 
 ### 2.2 Matriz consolidada del talento humano de GUSOF
 
@@ -91,14 +94,14 @@ En condiciones ordinarias, el cumplimiento del deber sin novedades negativas con
 | 3 | IJ DYCK LOPEZ | Plantilla; SISGE; SICOE | Coautor de la plantilla institucional Angular 21 / .NET 10, de SISGE (Archivo General de 116 unidades) y de SICOE | **1.250**: coautoría de tres soluciones, entre ellas la base tecnológica de los nuevos desarrollos |
 | 4 | IT FRANKLIN PUENTES | Plantilla; SISGE; SICOE | Coautor de la plantilla institucional, de SISGE y de SICOE | **1.250**: coautoría de tres soluciones, entre ellas la base tecnológica de los nuevos desarrollos |
 | 5 | SI CRISTIAN RODRIGUEZ QUINTERO (*) | SIEDCO; Plantilla; SISGE; SICOE | Modernización del SIEDCO (más de 40 millones de registros, consolidación de 5 sistemas); coautor de la plantilla, SISGE y SICOE | **1.250**: modernización de un sistema misional crítico y participación en otras tres soluciones |
-| 6 | PT WILSON LOPEZ | Plantilla; SISGE; SICOE | Coautor de la plantilla institucional, de SISGE y de SICOE | **1.250**: coautoría de tres soluciones, entre ellas la base tecnológica de los nuevos desarrollos |
+| 6 | PT WILSON LOPEZ DE ALBA (**) | Plantilla; SISGE; SICOE; AppPol | Coautor de la plantilla institucional, de SISGE y de SICOE; mejoras de los módulos operativos de AppPol | **1.250**: coautoría de cuatro soluciones, entre ellas la base tecnológica de los nuevos desarrollos |
 | 7 | PT CARLOS SOTO VEGA | PPL | Diseño e implementación del sistema PPL (6 módulos) con despliegue nacional | **1.250**: sistema de alcance nacional en un proceso sensible en derechos humanos, desarrollado por un solo funcionario |
 | 8 | SI ANDRES SANCHEZ CARDOZO | PSI | Coadministrador del PSI; implementación del doble factor vía IPD (primer sistema) y mejoras del módulo EVA | **1.250**: primer sistema institucional con doble factor vía IPD; mejoras al proceso de evaluación del desempeño |
 | 9 | PT MARIA CAMILA GOMAJOA | PSI | Coadministradora del PSI; implementación del doble factor vía IPD y mejoras del módulo EVA | **1.250**: primer sistema institucional con doble factor vía IPD; mejoras al proceso de evaluación del desempeño |
 | 10 | IT DIEGO FERNANDO QUINTERO LOAIZA | SECAD | Integrante del equipo de integraciones API REST (Antioquia Segura, Premier One) y Android ELS | **1.250**: interoperabilidad en la atención de emergencias |
 | 11 | SI BREINER DUVAN RODRIGUEZ LEAL | SECAD; SIPAZ | Integraciones de SECAD; coliderazgo de la fase 2 de SIPAZ (módulos Diálogos, DIPRO y Entidades del Orden Nacional) | **1.250**: dos soluciones de alto impacto |
 | 12 | IT JHON JAIRO RODRIGUEZ BECERRA | SIBIE; SIGAS | Módulo de Turismo y Recreación de SIBIE (reservas y pagos PSE); coautor de SIGAS | **1.250**: dos soluciones, una de ellas en producción con beneficio nacional |
-| 13 | IJ MARVIN MANUEL MARTINEZ SAMPAYO | SIGAS; SINAR | Coautor de SIGAS (2 meses frente a 7 previstos); integrante del equipo de SINAR | **1.250**: participación en dos soluciones logísticas |
+| 13 | IJ MARVIN MANUEL MARTINEZ SAMPAYO | PIP; SIGAS; SINAR | Integraciones de la PIP con la Registraduría, el DAFP y el Ministerio de Minas y Energía; coautor de SIGAS (2 meses frente a 7 previstos); integrante del equipo de SINAR | **1.250**: tres soluciones, entre ellas la plataforma de interoperabilidad institucional |
 | 14 | IJ HEINAR ANDRES BERNAL PELAEZ | SIGAS | Coautor de SIGAS, construido sin contratación externa ni licenciamiento | **1.250**: desarrollo sin costos de licenciamiento, en menos de un tercio del tiempo previsto |
 | 15 | SI JOSE LUIS ESTEPA ORTIZ | SIGEV; Registro de Visitantes | Desarrollo de SIGEV (en producción desde septiembre de 2026) y del módulo que reemplaza a SICOVI | **1.250**: dos soluciones de uso transversal, una en producción desde septiembre de 2026 |
 | 16 | IJ JOHN HENRY FANDIÑO CHAVES | SIPAZ | Coliderazgo de la fase 2 de SIPAZ, endurecimiento de la seguridad y registro del software a nombre de la Policía Nacional | **1.250**: herramienta propia para la misión de paz, registrada a nombre de la Institución |
@@ -107,19 +110,25 @@ En condiciones ordinarias, el cumplimiento del deber sin novedades negativas con
 | 19 | SI JULIAN JAVIER PUENTE ARIAS | SIPOR | Culminación, implementación y puesta en producción de SIPOR (noviembre de 2026, 10 meses de trabajo) | **1.250**: producción acreditada con control de cambios |
 | 20 | MY MAURO ESTEPHANO VIZCAINO RODRIGUEZ | SINAR | Integrante del equipo de SINAR (según la tabla del insumo) | **1.250**: control y trazabilidad del patrimonio logístico institucional |
 | 21 | IT JASON GALVIS CAMARGO | SINAR | Integrante del equipo de SINAR | **1.250**: control y trazabilidad del patrimonio logístico institucional |
-| 22 | SI JOSE ALVARO GONZALEZ VELASQUEZ | SINAR | Integrante del equipo de SINAR | **1.250**: control y trazabilidad del patrimonio logístico institucional |
+| 22 | SI JOSE ALVARO GONZALEZ VELASQUEZ (***) | SINAR; AppPol | Integrante de los equipos de SINAR y de AppPol (módulo electoral integrado con SIPDE) | **1.250**: dos soluciones, una de ellas de uso operativo nacional |
 | 23 | SI DAVID ANCIZAR CIRO ALVAREZ | SINAR | Integrante del equipo de SINAR | **1.250**: control y trazabilidad del patrimonio logístico institucional |
 | 24 | SI FABIAN ALBERTO BONILLA ASCENCIO | SINAR | Integrante del equipo de SINAR | **1.250**: control y trazabilidad del patrimonio logístico institucional |
-| 25 | PT CRISTIAN ALEXANDER TORO SALAZAR | SINAR | Integrante del equipo de SINAR | **1.250**: control y trazabilidad del patrimonio logístico institucional |
+| 25 | PT CRISTIAN ALEXANDER TORO SALAZAR | PIP; SINAR | Integrante del equipo de la PIP (integraciones con la Registraduría, el DAFP y el Ministerio de Minas y Energía) y de SINAR | **1.250**: interoperabilidad con entidades del Estado y control logístico |
+| 26 | SI JHON FERNANDO RUIZ SALINAS | AppPol | Evolución de AppPol: módulos Alerta Rosa (personas desaparecidas) y Plan Democracia y Voto Seguro | **1.250**: entregas fechadas en 2026 con impacto operativo nacional |
+| 27 | SI VICTOR HUGO TANGARIFE OSPINA | AppPol | Evolución de AppPol y endurecimiento de la seguridad de la aplicación y su API REST | **1.250**: remediación de vulnerabilidades de la aplicación móvil institucional |
 
-(*) El insumo conjunto de Plantilla, SISGE y SICOE lo menciona como "si Cristian Rodriguez". Se asume que es el mismo SI CRISTIAN RODRIGUEZ QUINTERO de SIEDCO, lo cual debe validarse (Anexo A.5). Si fueran dos personas distintas, el total de funcionarios únicos sería 26.
+(*) El insumo conjunto de Plantilla, SISGE y SICOE lo menciona como "si Cristian Rodriguez". Se asume que es el mismo SI CRISTIAN RODRIGUEZ QUINTERO de SIEDCO, lo cual debe validarse (Anexo A.5). Si fueran dos personas distintas, habría un funcionario más.
+
+(**) El insumo de la Plantilla lo menciona como "Pt Wilson Lopez" y el de AppPol como "PT LOPEZ DE ALBA WILSON". Se asume que es la misma persona (Anexo A.5).
+
+(***) El insumo de AppPol lo menciona como "SI ALVARO GONZALEZ". Se asume que es el SI JOSE ALVARO GONZALEZ VELASQUEZ de SINAR (Anexo A.5).
 
 ### 2.3 Síntesis de la solicitud
 
 | Calificación solicitada | Funcionarios | % del total |
 |---|:-:|:-:|
-| 1.250 puntos | 25 | 100 % |
-| **Total** | **25** | **100 %** |
+| 1.250 puntos | 27 | 100 % |
+| **Total** | **27** | **100 %** |
 
 Se solicita la misma calificación para todos los integrantes, en reconocimiento a un resultado construido colectivamente por el grupo. El valor económico de ese resultado se presenta en la sección 3.
 
@@ -127,7 +136,7 @@ Se solicita la misma calificación para todos los integrantes, en reconocimiento
 
 ## 3. Valor económico generado para la Institución
 
-> **Mensaje clave:** si la Policía Nacional hubiera contratado con una casa de desarrollo de software externa el esfuerzo de ingeniería que GUSOF invirtió durante 2026, con un año de soporte incluido, el costo estimado habría sido de **cerca de 7.200 millones de pesos** (escenario base), en un rango de **4.600 a 9.600 millones de pesos** según la tarifa y la dedicación supuestas. Como el trabajo lo hizo personal de planta, cuya remuneración ya hace parte de los costos fijos de la Institución, ese valor es un **costo de contratación externa que la Policía Nacional evitó**.
+> **Mensaje clave:** si la Policía Nacional hubiera contratado con una casa de desarrollo de software externa el esfuerzo de ingeniería que GUSOF invirtió durante 2026, con un año de soporte incluido, el costo estimado habría sido de **7.776 millones de pesos** (escenario base), en un rango de **4.977 a 10.368 millones de pesos** según la tarifa y la dedicación supuestas. Como el trabajo lo hizo personal de planta, cuya remuneración ya hace parte de los costos fijos de la Institución, ese valor es un **costo de contratación externa que la Policía Nacional evitó**.
 
 ### 3.1 Metodología de cálculo
 
@@ -137,10 +146,10 @@ El valor se estima como el precio que una casa de desarrollo de software habría
 
 | Parámetro | Valor (escenario base) | Fundamento |
 |---|---|---|
-| Funcionarios | 25 | Los identificados en los insumos (sección 2.2). No incluye al cuarto integrante de SIGAS, que no está identificado |
+| Funcionarios | 27 | Los identificados en los insumos (sección 2.2). No incluye al cuarto integrante de SIGAS, que no está identificado |
 | Meses efectivos de trabajo en 2026 | 10 | Descuenta vacaciones, capacitación y otras actividades del servicio. Coincide con la duración que reportan los insumos de GESPO (marzo a diciembre) y SIPOR (10 meses) |
 | Horas productivas por mes | 160 | 8 horas × 20 días hábiles. Supuesto conservador, inferior a la jornada laboral legal |
-| Horas totales de ingeniería | **40.000** | 25 funcionarios × 10 meses × 160 horas |
+| Horas totales de ingeniería | **43.200** | 27 funcionarios × 10 meses × 160 horas |
 | Tarifa comercial por hora (senior full stack) | **150.000 COP** (≈ 37,5 USD) | Tope de la franja local de outsourcing en Colombia (4.000 a 6.000 USD por mes de 160 horas, es decir, 25 a 37,5 USD/hora) y por debajo de las tarifas que cobran los proveedores nearshore por un senior colombiano (45 a 75 USD/hora). Ver referencias en 3.7 |
 | Soporte y mantenimiento | 20 % del valor del desarrollo, por un año | Supuesto de referencia para un contrato anual de soporte, mantenimiento correctivo y ajustes menores |
 | Tasa de cambio de referencia | 4.000 COP/USD | Valor redondeado para convertir las tarifas en dólares. Debe actualizarse con la TRM oficial de la fecha de firma |
@@ -149,9 +158,9 @@ El valor se estima como el precio que una casa de desarrollo de software habría
 
 | Concepto | Cálculo | Valor (COP) |
 |---|---|--:|
-| Desarrollo de las soluciones | 40.000 horas × 150.000 COP | 6.000.000.000 |
-| Soporte y mantenimiento del primer año | 20 % del desarrollo | 1.200.000.000 |
-| **Costo de contratación externa evitado** | | **7.200.000.000** |
+| Desarrollo de las soluciones | 43.200 horas × 150.000 COP | 6.480.000.000 |
+| Soporte y mantenimiento del primer año | 20 % del desarrollo | 1.296.000.000 |
+| **Costo de contratación externa evitado** | | **7.776.000.000** |
 
 ### 3.3 Análisis de sensibilidad
 
@@ -159,11 +168,11 @@ Para dar a la cifra un margen defendible, se calcularon tres escenarios:
 
 | Escenario | Meses efectivos | Tarifa por hora | Desarrollo | Soporte (20 %) | **Total** |
 |---|:-:|--:|--:|--:|--:|
-| Conservador | 8 | 120.000 COP | 3.840 millones | 768 millones | **4.608 millones** |
-| **Base** | **10** | **150.000 COP** | **6.000 millones** | **1.200 millones** | **7.200 millones** |
-| Referencia de proveedores nearshore | 10 | 200.000 COP (≈ 50 USD) | 8.000 millones | 1.600 millones | **9.600 millones** |
+| Conservador | 8 | 120.000 COP | 4.147 millones | 829 millones | **4.977 millones** |
+| **Base** | **10** | **150.000 COP** | **6.480 millones** | **1.296 millones** | **7.776 millones** |
+| Referencia de proveedores nearshore | 10 | 200.000 COP (≈ 50 USD) | 8.640 millones | 1.728 millones | **10.368 millones** |
 
-Incluso en el escenario más conservador, el costo de contratación externa evitado supera los **4.600 millones de pesos**.
+Incluso en el escenario más conservador, el costo de contratación externa evitado se acerca a los **5.000 millones de pesos**. Con las tarifas de los proveedores nearshore supera los **10.000 millones**.
 
 ### 3.4 Distribución indicativa por frente de trabajo (escenario base)
 
@@ -171,26 +180,28 @@ Las horas de cada funcionario (1.600 en el escenario base) se asignaron a los fr
 
 | Eje | Frente / sistema | Funcionarios | Horas asignadas | Valor estimado (millones de COP) |
 |---|---|:-:|--:|--:|
+| A | PIP | 2 (ambos compartidos) | 1.333 | 240 |
 | A | SIPDE | 1 | 1.600 | 288 |
+| A | AppPol | 4 (2 compartidos) | 4.800 | 864 |
 | A | GESPO | 1 | 1.600 | 288 |
 | A | SIEDCO | 1 (compartido) | 800 | 144 |
 | A | IRIS-P1 | 1 (compartido) | 800 | 144 |
-| A | SECAD | 3 | 3.200 | 576 |
+| A | SECAD | 3 (2 compartidos) | 3.200 | 576 |
 | A | PPL | 1 | 1.600 | 288 |
-| A | SIPAZ | 2 | 2.400 | 432 |
-| B | SINAR | 7 | 10.400 | 1.872 |
-| B | SIGAS | 3 | 3.200 | 576 |
+| A | SIPAZ | 2 (1 compartido) | 2.400 | 432 |
+| B | SINAR | 7 (3 compartidos) | 8.533 | 1.536 |
+| B | SIGAS | 3 (2 compartidos) | 2.933 | 528 |
 | B | SIPLA | 1 | 1.600 | 288 |
-| B | Plantilla institucional, SISGE y SICOE | 4 | 5.600 | 1.008 |
+| B | Plantilla institucional, SISGE y SICOE | 4 (2 compartidos) | 4.800 | 864 |
 | C | SIPOR | 1 | 1.600 | 288 |
 | C | SIBIE | 1 (compartido) | 800 | 144 |
 | C | PSI | 2 | 3.200 | 576 |
 | C | SIGEV y Registro de Visitantes | 1 | 1.600 | 288 |
-| | **Total** | **25** | **40.000** | **7.200** |
+| | **Total** | **27** | **43.200** | **7.776** |
 
-**Por eje:** A, servicio de policía e información misional: 2.160 millones. B, gestión logística, administrativa y de planeación: 3.744 millones. C, talento humano, bienestar y servicios internos: 1.296 millones.
+**Por eje:** A, servicio de policía e información misional: 3.264 millones. B, gestión logística, administrativa y de planeación: 3.216 millones. C, talento humano, bienestar y servicios internos: 1.296 millones.
 
-> El reparto por partes iguales es una simplificación. Sistemas como SIEDCO, IRIS-P1 y SIBIE aparecen con un valor menor porque sus responsables también trabajaron en otros frentes, no porque sean de menor tamaño. El total no depende de este reparto.
+> El reparto por partes iguales es una simplificación, y las horas con decimales se redondearon. Sistemas como la PIP, SIEDCO, IRIS-P1 y SIBIE aparecen con un valor menor porque sus integrantes también trabajaron en otros frentes, no porque sean de menor tamaño o importancia. El total no depende de este reparto.
 
 ### 3.5 Contraste con un caso documentado: SIGAS
 
@@ -202,13 +213,14 @@ El insumo de SIGAS indica que el proyecto se planeó para **7 meses** con **4 fu
 | Soporte del primer año | 20 % | 134.400.000 |
 | **Total** | | **806.400.000** |
 
-En la distribución de la sección 3.4, SIGAS aparece con 576 millones de pesos. Que el caso documentado arroje un valor más alto confirma que el modelo general es **conservador**.
+En la distribución de la sección 3.4, SIGAS aparece con 528 millones de pesos. Que el caso documentado arroje un valor más alto confirma que el modelo general es **conservador**.
 
 ### 3.6 Lo que la cifra no incluye
 
 El valor estimado es un piso, no un techo, porque deja por fuera:
 
 - **Licenciamiento evitado:** SIGAS se construyó sin licencias comerciales, y SIPLA reemplaza una plataforma comercial sin soporte. El insumo de SIPLA reporta una cifra de costos recurrentes que aún debe validarse (Anexo A.5).
+- **Plataformas de integración:** la PIP cumple funciones que en el mercado suelen cubrirse con plataformas comerciales de gestión de API. Su licenciamiento no se incluyó en el cálculo.
 - **Roles adicionales que una casa de software factura aparte:** gerencia de proyecto, arquitectura, pruebas de calidad y documentación. En GUSOF esas funciones las asumieron los mismos funcionarios.
 - **Soporte posterior al primer año:** los sistemas seguirán operando y evolucionando con personal propio durante varios años.
 - **Infraestructura y alojamiento** de las soluciones.
@@ -226,7 +238,6 @@ Referencias de tarifas consultadas (publicaciones de 2026 de empresas del sector
 - Gilzor, *Nearshore Software Development Rates 2026*, con tarifas de proveedor en Latinoamérica de 45 a 75 USD por hora: https://www.gilzor.com/insights/nearshore-software-development-rates
 - Kore BPO, *Nearshore Software Developers Pricing 2026*, que da para Colombia entre 28 y 55 USD por hora: https://korebpo.com/nearshore-software-developers-pricing/
 
-
 ---
 
 ## 4. Portafolio de sistemas y soluciones 2026
@@ -239,7 +250,52 @@ Las soluciones se organizan en tres ejes de valor institucional. Cada frente pre
 
 ---
 
-### 4.1 SIPDE: Sistema de Información Plan Democracia
+### 4.1 PIP: Plataforma de Interoperabilidad de la Policía Nacional
+
+#### Propósito estratégico y proceso institucional impactado
+
+La PIP es la **plataforma de interoperabilidad de la Policía Nacional**. Según la descripción de la Jefatura de GUSOF, orquesta las integraciones de los sistemas institucionales con sistemas externos mediante servicios API REST, cada uno con sus propios mecanismos de autenticación y control. Gracias a ella, la Policía Nacional no solo conecta sistemas: también **se integra con otras instituciones y entidades del Estado** para intercambiar información de forma segura, controlada y trazable. El insumo de IRIS-P1, además, menciona la PIP entre los servicios institucionales de identidad con los que se integró el doble factor de ese sistema (sección 4.6).
+
+Por su función de enlace, la PIP es una pieza de infraestructura crítica. De su disponibilidad y seguridad dependen consultas que usan, entre otros, la inteligencia policial, la investigación criminal, la incorporación de personal, las zonas de atención, la Policía Fiscal y Aduanera y las seccionales de Tránsito y Transporte.
+
+#### Alcance funcional, tecnológico e innovación implementada
+
+Durante 2026, el equipo de la PIP diseñó y desarrolló tres integraciones con entidades estratégicas del Estado:
+
+- **Registraduría Nacional del Estado Civil:** nuevas capacidades de consulta sobre **identificación de menores de edad, estado civil e identificación de cónyuges**, información que antes no estaba disponible para la Policía Nacional. Esto fortalece la inteligencia policial, la investigación criminal y la incorporación de personal, reduce los tiempos de respuesta y aporta más elementos de análisis para las decisiones institucionales, dentro del marco legal aplicable.
+- **Departamento Administrativo de la Función Pública (DAFP):** mecanismos automatizados para validar **inhabilidades por delitos sexuales, antecedentes judiciales y multas pendientes por comportamientos contrarios a la convivencia**, que dan transparencia y legalidad a los procesos de vinculación y contratación estatal. Los servicios implementados registran **más de 600.000 peticiones**, lo que evidencia su uso efectivo y su alcance interinstitucional.
+- **Ministerio de Minas y Energía:** consulta de las **guías de movilización de combustible**. Transforma controles tradicionales en procedimientos preventivos con soporte tecnológico para las zonas de atención, la Policía Fiscal y Aduanera y las seccionales de Tránsito y Transporte, en la lucha contra el contrabando, el hurto y el desvío de hidrocarburos.
+- **Valor agregado frente al esquema anterior:** la interoperabilidad funciona en dos sentidos. La Policía Nacional **consume** información de otras entidades que antes no tenía disponible (Registraduría y Ministerio de Minas y Energía), y **presta** servicios de validación al resto del Estado (DAFP). Así se posiciona como un aliado estratégico en la transformación digital, la transparencia y la eficiencia administrativa.
+
+#### Evidencia visual del sistema
+
+El insumo de la PIP no incluye imágenes. Por la naturaleza de la plataforma, se recomienda incorporar el catálogo de servicios expuestos, un diagrama de arquitectura de integración o el tablero de peticiones por servicio (ver Anexo A.5).
+
+#### Equipo de trabajo y sustentación individual de aportes
+
+> Nota de trazabilidad: el insumo está redactado en primera persona por quien se identifica como "administrador y desarrollador de la PIP", sin precisar cuál de los dos integrantes es. Relaciona como equipo a IJ MARVIN MANUELA MARTINEZ SAMPAYO, transcrito aquí como MANUEL por coincidir con el mismo funcionario de SIGAS y SINAR, y a PT CRISTIAN ALEXANDER TORO SALAZAR. El aporte se acredita como corresponsabilidad del equipo.
+
+**IJ MARVIN MANUEL MARTINEZ SAMPAYO**. Rol: integrante del equipo de administración y desarrollo de la PIP. También participó en SIGAS (sección 4.11) y SINAR (sección 4.10).
+
+- *Desarrollo ejecutado:* participó en el diseño y desarrollo de las integraciones de la PIP con la Registraduría Nacional del Estado Civil, el DAFP y el Ministerio de Minas y Energía.
+- *Desafío resuelto:* el equipo habilitó el acceso a fuentes de información estratégicas que antes no estaban disponibles para la Institución, con servicios seguros y controlados entre entidades.
+- *Valor para el servicio:* más capacidades para la inteligencia, la investigación criminal, la incorporación de personal y el control de hidrocarburos, además de servicios de validación para la contratación estatal con más de 600.000 peticiones.
+- *Calificación solicitada:* **1.250 puntos**.
+
+**PT CRISTIAN ALEXANDER TORO SALAZAR**. Rol: integrante del equipo de administración y desarrollo de la PIP. También participó en SINAR (sección 4.10).
+
+- *Desarrollo ejecutado:* participó en la construcción y operación de los servicios API REST de la PIP con la Registraduría, el DAFP y el Ministerio de Minas y Energía.
+- *Desafío resuelto:* el equipo garantizó servicios disponibles y seguros para un volumen de uso que supera las 600.000 peticiones en las validaciones para el DAFP.
+- *Valor para el servicio:* la Policía Nacional se consolida como proveedora y consumidora confiable de información dentro del Estado.
+- *Calificación solicitada:* **1.250 puntos**.
+
+#### Balance del impacto del sistema
+
+La PIP es el **eje de la interoperabilidad institucional**: conecta a la Policía Nacional con el resto del Estado. En 2026 incorporó información que la Institución no tenía, sobre menores de edad, estado civil, cónyuges y movilización de combustibles, y prestó servicios de validación con un uso que supera las 600.000 peticiones. Su impacto no se limita a un sistema: alcanza a todas las dependencias y entidades que consumen sus servicios.
+
+---
+
+### 4.2 SIPDE: Sistema de Información Plan Democracia
 
 #### Propósito estratégico y proceso institucional impactado
 
@@ -270,11 +326,69 @@ SIPDE permite **planear, coordinar, administrar y supervisar el servicio policia
 
 #### Balance del impacto del sistema
 
-SIPDE es la solución con el **impacto cuantificado más amplio** del portafolio 2026. Convirtió una necesidad estratégica, la seguridad del proceso electoral, en una capacidad tecnológica propia, operada a escala nacional y desarrollada por un solo funcionario de GUSOF.
+SIPDE es la solución con el **impacto cuantificado más amplio** del portafolio 2026. Convirtió una necesidad estratégica, la seguridad del proceso electoral, en una capacidad tecnológica propia, operada a escala nacional y desarrollada por un solo funcionario de GUSOF. Su alcance llegó a terreno mediante el módulo Plan Democracia y Voto Seguro de AppPol (sección 4.3), integrado con SIPDE.
 
 ---
 
-### 4.2 GESPO: Sistema de Gestión del Servicio de Policía
+### 4.3 AppPol: Aplicación Móvil de Policía y su API REST
+
+#### Propósito estratégico y proceso institucional impactado
+
+AppPol es la **aplicación móvil que usa el personal policial en terreno**, junto con la API REST que la conecta con los sistemas institucionales. Soporta consultas de antecedentes e IMEI, reportes, medidas de protección y alertas operativas. Su evolución tiene impacto directo en la seguridad del policía y en la oportunidad de la respuesta institucional a nivel nacional.
+
+#### Alcance funcional, tecnológico e innovación implementada
+
+Durante el primer semestre de 2026 se completó el **100 % del plan de evolución, estabilización y fortalecimiento** de AppPol y su API REST, con entregas fechadas:
+
+- **Módulo Alerta Rosa (personas desaparecidas), finalizado el 29/05/2026 y desarrollado en .NET MAUI:** registra la información del reportante, las características de la persona desaparecida, las circunstancias de la desaparición, los factores de riesgo y evidencia fotográfica. Optimiza el reporte inicial, elimina registros manuales y facilita una reacción policial oportuna.
+- **Módulo Plan Democracia y Voto Seguro, con pruebas certificadas el 18/06/2026,** antes de las elecciones presidenciales del 21/06/2026. Sus cuatro submódulos permiten gestionar novedades del personal y de los puestos de votación, hacer seguimiento a candidatos y sedes de campaña y generar **alertas georreferenciadas en tiempo real mediante integración con SIPDE (sección 4.2) y ArcGIS**. Esto fortalece la coordinación y la capacidad de respuesta de los PMU.
+- **Ciberseguridad, entregada el 19/06/2026:** remediación de vulnerabilidades y endurecimiento de la seguridad con controles contra dispositivos que tengan activado el modo desarrollador, autenticación y manejo de tokens más robustos, validación de datos y actualización de componentes vulnerables, conforme a los lineamientos de seguridad de la OFTIC.
+- **Mejoras operativas entre el 05/04/2026 y el 24/04/2026:** alertas multisensoriales en las consultas de antecedentes, flujos optimizados de medidas de protección por violencia de género, formularios GESCOV y consulta de IMEI actualizados, y correcciones de visualización en **18 pantallas**.
+- **Valor agregado frente al esquema anterior:** menos errores y menos tiempo de digitación en terreno, más seguridad para el personal policial y mitigación de riesgos de acceso no autorizado, fuga y manipulación de información institucional.
+
+#### Evidencia visual del sistema
+
+El insumo de AppPol no incluye imágenes. Se recomienda incorporar capturas de los módulos Alerta Rosa y Plan Democracia y Voto Seguro (ver Anexo A.5).
+
+#### Equipo de trabajo y sustentación individual de aportes
+
+> Nota de trazabilidad: el insumo relaciona a los cuatro integrantes sin discriminar tareas individuales. Dos de ellos figuran con nombre abreviado o en orden apellido – nombre (ver Anexos A.4 y A.5).
+
+**SI JOSE ALVARO GONZALEZ VELASQUEZ** (en el insumo, "SI ALVARO GONZALEZ"). Rol: integrante del equipo de AppPol. También participó en SINAR (sección 4.10).
+
+- *Desarrollo ejecutado:* participó en la evolución, estabilización y fortalecimiento de AppPol y su API REST durante el primer semestre de 2026.
+- *Desafío resuelto:* el equipo entregó el módulo electoral con pruebas certificadas tres días antes de las elecciones presidenciales, integrado con SIPDE y ArcGIS.
+- *Valor para el servicio:* alertas georreferenciadas en tiempo real para los PMU durante una jornada electoral nacional.
+- *Calificación solicitada:* **1.250 puntos**.
+
+**SI JHON FERNANDO RUIZ SALINAS**. Rol: integrante del equipo de AppPol.
+
+- *Desarrollo ejecutado:* participó en el desarrollo de los módulos Alerta Rosa y Plan Democracia y Voto Seguro y en las mejoras de los módulos operativos.
+- *Desafío resuelto:* el equipo digitalizó el reporte inicial de personas desaparecidas, con factores de riesgo y evidencia fotográfica, y eliminó los registros manuales.
+- *Valor para el servicio:* reacción policial más oportuna ante desapariciones, un caso en el que el tiempo es determinante.
+- *Calificación solicitada:* **1.250 puntos**.
+
+**SI VICTOR HUGO TANGARIFE OSPINA**. Rol: integrante del equipo de AppPol.
+
+- *Desarrollo ejecutado:* participó en la remediación de vulnerabilidades y el endurecimiento de la seguridad de la aplicación y su API REST, y en la evolución de sus módulos.
+- *Desafío resuelto:* el equipo implementó controles contra dispositivos con modo desarrollador activo, reforzó la autenticación y el manejo de tokens y actualizó los componentes vulnerables.
+- *Valor para el servicio:* menor riesgo de acceso no autorizado, fuga o manipulación de información institucional desde los dispositivos móviles.
+- *Calificación solicitada:* **1.250 puntos**.
+
+**PT WILSON LOPEZ DE ALBA** (en el insumo, "PT LOPEZ DE ALBA WILSON"). Rol: integrante del equipo de AppPol. También participó en la plantilla institucional, SISGE y SICOE (sección 4.13).
+
+- *Desarrollo ejecutado:* participó en las mejoras de los módulos operativos de AppPol: alertas multisensoriales, medidas de protección por violencia de género, formularios GESCOV, consulta de IMEI y correcciones en 18 pantallas.
+- *Desafío resuelto:* el equipo redujo errores y tiempos de digitación en los procedimientos de terreno.
+- *Valor para el servicio:* mayor seguridad del personal policial y procedimientos más ágiles, incluida la protección de víctimas de violencia de género.
+- *Calificación solicitada:* **1.250 puntos**.
+
+#### Balance del impacto del sistema
+
+AppPol lleva las capacidades de GUSOF **directamente a las manos del policía en la calle**. En 2026 entregó, con fechas verificables, un módulo para personas desaparecidas, un módulo electoral integrado con SIPDE a tiempo para las elecciones presidenciales y un paquete de seguridad que protege la información institucional en los dispositivos móviles.
+
+---
+
+### 4.4 GESPO: Sistema de Gestión del Servicio de Policía
 
 #### Propósito estratégico y proceso institucional impactado
 
@@ -339,7 +453,7 @@ GESPO une, en una sola herramienta, la gestión administrativa del servicio y la
 
 ---
 
-### 4.3 SIEDCO: Sistema de Información Estadístico, Delincuencial, Contravencional y Operativo
+### 4.5 SIEDCO: Sistema de Información Estadístico, Delincuencial, Contravencional y Operativo
 
 #### Propósito estratégico y proceso institucional impactado
 
@@ -372,7 +486,7 @@ La modernización del SIEDCO es una **inversión de continuidad institucional**:
 
 ---
 
-### 4.4 IRIS-P1: Instrumento de Recolección de Información para el Servicio de Policía
+### 4.6 IRIS-P1: Instrumento de Recolección de Información para el Servicio de Policía
 
 #### Propósito estratégico y proceso institucional impactado
 
@@ -414,7 +528,7 @@ IRIS-P1 reúne en un mismo producto modernización arquitectónica, **seguridad 
 
 ---
 
-### 4.5 SECAD: Sistema de Seguimiento y Control de Atención de Casos
+### 4.7 SECAD: Sistema de Seguimiento y Control de Atención de Casos
 
 #### Propósito estratégico y proceso institucional impactado
 
@@ -462,7 +576,7 @@ Las integraciones de SECAD muestran la **capacidad de GUSOF para hacer interoper
 
 ---
 
-### 4.6 PPL: Sistema de Información de Registro y Control de Personas Privadas de la Libertad
+### 4.8 PPL: Sistema de Información de Registro y Control de Personas Privadas de la Libertad
 
 #### Propósito estratégico y proceso institucional impactado
 
@@ -497,7 +611,7 @@ PPL da respuesta tecnológica propia a un **proceso sensible en materia de derec
 
 ---
 
-### 4.7 SIPAZ: Sistema de Información para la Edificación de la Paz (fase 2)
+### 4.9 SIPAZ: Sistema de Información para la Edificación de la Paz (fase 2)
 
 #### Propósito estratégico y proceso institucional impactado
 
@@ -546,7 +660,7 @@ SIPAZ demuestra iniciativa y sentido de pertenencia: además de entregar la func
 
 ---
 
-### 4.8 SINAR: Sistema de Información de Administración de Recursos
+### 4.10 SINAR: Sistema de Información de Administración de Recursos
 
 #### Propósito estratégico y proceso institucional impactado
 
@@ -584,7 +698,7 @@ SINAR permite que la Policía Nacional responda con agilidad tres preguntas clav
 - *Valor para el servicio:* una base más segura y confiable para planear necesidades, asignar recursos y proteger el patrimonio público.
 - *Calificación solicitada:* **1.250 puntos**.
 
-**IJ MARVIN MANUEL MARTINEZ SAMPAYO**. Rol: integrante del equipo de SINAR (según la Figura 15). También es coautor de SIGAS (sección 4.9).
+**IJ MARVIN MANUEL MARTINEZ SAMPAYO**. Rol: integrante del equipo de SINAR (según la Figura 15). También participó en SIGAS (sección 4.11) y en la PIP (sección 4.1).
 
 - *Desarrollo ejecutado:* participó en el desarrollo de SINAR y de sus módulos de control de recursos.
 - *Desafío resuelto:* contribuyó a la trazabilidad del historial de cada bien y a la centralización de la información logística.
@@ -598,7 +712,7 @@ SINAR permite que la Policía Nacional responda con agilidad tres preguntas clav
 - *Valor para el servicio:* menos tiempo dedicado al seguimiento administrativo y más tiempo disponible para labores que fortalecen el servicio al ciudadano.
 - *Calificación solicitada:* **1.250 puntos**.
 
-**SI JOSE ALVARO GONZALEZ VELASQUEZ**. Rol: integrante del equipo de SINAR (según la Figura 15).
+**SI JOSE ALVARO GONZALEZ VELASQUEZ**. Rol: integrante del equipo de SINAR (según la Figura 15). También participó en AppPol (sección 4.3).
 
 - *Desarrollo ejecutado:* participó en el desarrollo de SINAR y de sus módulos de control de recursos.
 - *Desafío resuelto:* el equipo garantizó un registro organizado que respalda cada actuación ante auditorías.
@@ -619,7 +733,7 @@ SINAR permite que la Policía Nacional responda con agilidad tres preguntas clav
 - *Valor para el servicio:* detección oportuna de inconsistencias y mejor criterio en la asignación de recursos.
 - *Calificación solicitada:* **1.250 puntos**.
 
-**PT CRISTIAN ALEXANDER TORO SALAZAR**. Rol: integrante del equipo de SINAR (según la Figura 15).
+**PT CRISTIAN ALEXANDER TORO SALAZAR**. Rol: integrante del equipo de SINAR (según la Figura 15). También participó en la PIP (sección 4.1).
 
 - *Desarrollo ejecutado:* participó en la construcción de SINAR y de sus módulos funcionales.
 - *Desafío resuelto:* el equipo dejó el conocimiento del sistema dentro de la Institución, de modo que pueda ajustarse con personal propio.
@@ -632,7 +746,7 @@ SINAR aporta **transparencia y control sobre el patrimonio público** que respal
 
 ---
 
-### 4.9 SIGAS: Sistema de Información para la Gestión y Administración de Servicios
+### 4.11 SIGAS: Sistema de Información para la Gestión y Administración de Servicios
 
 #### Propósito estratégico y proceso institucional impactado
 
@@ -661,7 +775,7 @@ SIGAS atiende al **Área de Intervención de Cultivos Ilícitos (ARINT) de la Di
 
 > Nota de trazabilidad: el insumo indica que el proyecto se logró gracias al "esfuerzo articulado de 4 funcionarios", pero solo relaciona a tres. El cuarto integrante debe identificarse (Anexo A.5). Las tareas individuales no se discriminan.
 
-**IJ MARVIN MANUEL MARTINEZ SAMPAYO**. Rol: integrante del equipo de desarrollo de SIGAS.
+**IJ MARVIN MANUEL MARTINEZ SAMPAYO**. Rol: integrante del equipo de desarrollo de SIGAS. También participó en SINAR (sección 4.10) y en la PIP (sección 4.1).
 
 - *Desarrollo ejecutado:* participó en la construcción desde cero de SIGAS y de sus módulos de contratos, autorizaciones, recepción de servicios y supervisión.
 - *Desafío resuelto:* el equipo terminó en 2 meses un desarrollo proyectado para 7, sin contratación externa ni licenciamiento.
@@ -675,7 +789,7 @@ SIGAS atiende al **Área de Intervención de Cultivos Ilícitos (ARINT) de la Di
 - *Valor para el servicio:* agilidad logística y eficiencia en el uso de los recursos públicos para la DIRAN.
 - *Calificación solicitada:* **1.250 puntos**.
 
-**IT JHON JAIRO RODRIGUEZ BECERRA**. Rol: integrante del equipo de desarrollo de SIGAS. También es responsable del módulo de Turismo y Recreación de SIBIE (sección 4.13).
+**IT JHON JAIRO RODRIGUEZ BECERRA**. Rol: integrante del equipo de desarrollo de SIGAS. También es responsable del módulo de Turismo y Recreación de SIBIE (sección 4.15).
 
 - *Desarrollo ejecutado:* participó en la construcción de SIGAS y de sus módulos especializados.
 - *Desafío resuelto:* el equipo sustituyó procesos manuales por un control centralizado en tiempo real, con acceso diferenciado para contratistas y funcionarios.
@@ -688,7 +802,7 @@ SIGAS muestra **eficiencia en la ejecución y ahorro institucional**: un product
 
 ---
 
-### 4.10 SIPLA: Sistema de Información de Planeación
+### 4.12 SIPLA: Sistema de Información de Planeación
 
 #### Propósito estratégico y proceso institucional impactado
 
@@ -721,11 +835,11 @@ SIPLA es el ejemplo más claro de **sustitución de tecnología comercial por de
 
 ---
 
-### 4.11 Plantilla institucional de desarrollo de software, SISGE y SICOE
+### 4.13 Plantilla institucional de desarrollo de software, SISGE y SICOE
 
 > Este frente agrupa tres soluciones que el insumo presenta de manera conjunta, con un mismo equipo de cuatro integrantes. Cada solución se documenta por separado y la sustentación del equipo es común.
 
-#### 4.11.1 Plantilla institucional de desarrollo de software
+#### 4.13.1 Plantilla institucional de desarrollo de software
 
 **Propósito estratégico:** estandarizar y modernizar el desarrollo de software de la Institución mediante una base tecnológica común para los nuevos sistemas de información.
 
@@ -738,7 +852,7 @@ SIPLA es el ejemplo más claro de **sustitución de tecnología comercial por de
 
 **Evidencia visual:** el insumo no incluye una imagen específica de la plantilla. SISGE y SICOE se presentan en el mismo insumo como desarrollos del equipo.
 
-#### 4.11.2 SISGE: Sistema de la Secretaría General (módulo de Archivo General)
+#### 4.13.2 SISGE: Sistema de la Secretaría General (módulo de Archivo General)
 
 **Propósito estratégico:** digitalizar y centralizar el **Diagnóstico Integral de Archivos de las 116 unidades policiales** del territorio nacional, en apoyo a la Secretaría General.
 
@@ -750,7 +864,7 @@ SIPLA es el ejemplo más claro de **sustitución de tecnología comercial por de
 
 *Figura 19. Pantalla de acceso de SISGE con la identidad de la Secretaría General, aviso legal y aceptación obligatoria de las políticas de seguridad (SGSI).*
 
-#### 4.11.3 SICOE: Sistema de gestión de comunicaciones institucionales
+#### 4.13.3 SICOE: Sistema de gestión de comunicaciones institucionales
 
 **Propósito estratégico:** gestionar digitalmente las comunicaciones institucionales y **fortalecer la integridad y confiabilidad de la información divulgada por la Oficina de Comunicaciones Estratégicas**.
 
@@ -760,7 +874,7 @@ SIPLA es el ejemplo más claro de **sustitución de tecnología comercial por de
 
 *Figura 20. Pantalla de acceso de SICOE con ingreso por Identificación Policial Digital (OUD/IPD con 2FA) y opción alterna de inicio con credenciales.*
 
-#### 4.11.4 Equipo de trabajo y sustentación individual de aportes
+#### 4.13.4 Equipo de trabajo y sustentación individual de aportes
 
 > Nota de trazabilidad: el insumo relaciona al equipo de forma abreviada ("ij dyck lopez, it franklin puentes, si Cristian Rodriguez, Pt Wilson Lopez"). Los nombres se transcriben así y deben completarse (Anexo A.5). El insumo no discrimina tareas individuales entre las tres soluciones.
 
@@ -778,21 +892,21 @@ SIPLA es el ejemplo más claro de **sustitución de tecnología comercial por de
 - *Valor para el servicio:* menos actividad manual, más seguridad e integridad de la información y mejores herramientas para el control institucional.
 - *Calificación solicitada:* **1.250 puntos**.
 
-**SI CRISTIAN RODRIGUEZ (QUINTERO)**. Rol: integrante del equipo de la plantilla institucional, SISGE y SICOE. También es responsable de la modernización de SIEDCO (sección 4.3).
+**SI CRISTIAN RODRIGUEZ (QUINTERO)**. Rol: integrante del equipo de la plantilla institucional, SISGE y SICOE. También es responsable de la modernización de SIEDCO (sección 4.5).
 
 - *Desarrollo ejecutado:* participó en la creación de la plantilla institucional y en el desarrollo de SISGE y SICOE.
 - *Desafío resuelto:* el equipo dejó una arquitectura de referencia moderna para los nuevos desarrollos y aplicó trazabilidad y seguimiento en tiempo real en SISGE.
 - *Valor para el servicio:* transformación digital de los procesos documentales y de comunicaciones de la Institución.
 - *Calificación solicitada:* **1.250 puntos**. La identidad con el funcionario de SIEDCO debe validarse.
 
-**PT WILSON LOPEZ**. Rol: integrante del equipo de la plantilla institucional, SISGE y SICOE.
+**PT WILSON LOPEZ DE ALBA**. Rol: integrante del equipo de la plantilla institucional, SISGE y SICOE. También participó en AppPol (sección 4.3).
 
 - *Desarrollo ejecutado:* participó en la creación de la plantilla institucional y en el desarrollo de SISGE y SICOE.
 - *Desafío resuelto:* el equipo integró la autenticación con Identificación Policial Digital y doble factor en SICOE y los controles documentales en SISGE.
 - *Valor para el servicio:* información institucional más confiable y procesos administrativos más eficientes.
 - *Calificación solicitada:* **1.250 puntos**.
 
-#### 4.11.5 Balance del impacto del frente
+#### 4.13.5 Balance del impacto del frente
 
 Este frente combina **infraestructura de desarrollo** (la plantilla), que multiplica la productividad de GUSOF en los proyectos futuros, con dos **soluciones de negocio** para la Secretaría General y la Oficina de Comunicaciones Estratégicas. El valor de la plantilla es acumulativo: cada sistema que la adopte heredará su arquitectura moderna y sus prácticas de seguridad.
 
@@ -802,7 +916,7 @@ Este frente combina **infraestructura de desarrollo** (la plantilla), que multip
 
 ---
 
-### 4.12 SIPOR: Sistema de Información para Profesionales Oficiales de la Reserva
+### 4.14 SIPOR: Sistema de Información para Profesionales Oficiales de la Reserva
 
 #### Propósito estratégico y proceso institucional impactado
 
@@ -836,7 +950,7 @@ SIPOR tiene **trazabilidad formal completa**: fecha de producción, control de c
 
 ---
 
-### 4.13 SIBIE: Sistema de Información de Bienestar Social y Familia (módulo de Turismo y Recreación)
+### 4.15 SIBIE: Sistema de Información de Bienestar Social y Familia (módulo de Turismo y Recreación)
 
 #### Propósito estratégico y proceso institucional impactado
 
@@ -871,7 +985,7 @@ SIBIE lleva la transformación digital al **bienestar del talento humano y de su
 
 ---
 
-### 4.14 PSI: Portal de Servicios Internos (doble factor y módulo EVA)
+### 4.16 PSI: Portal de Servicios Internos (doble factor y módulo EVA)
 
 #### Propósito estratégico y proceso institucional impactado
 
@@ -914,11 +1028,11 @@ El PSI **abrió el camino de la identidad digital reforzada** en la Institución
 
 ---
 
-### 4.15 SIGEV y módulo de Registro de Visitantes (reemplazo de SICOVI)
+### 4.17 SIGEV y módulo de Registro de Visitantes (reemplazo de SICOVI)
 
 > Este frente agrupa dos soluciones que el insumo presenta de manera conjunta, desarrolladas por el mismo funcionario.
 
-#### 4.15.1 SIGEV: Sistema de Gestión de Eventos
+#### 4.17.1 SIGEV: Sistema de Gestión de Eventos
 
 **Propósito estratégico:** facilitar la planificación, organización, administración y seguimiento de los eventos institucionales.
 
@@ -933,7 +1047,7 @@ El PSI **abrió el camino de la identidad digital reforzada** en la Institución
 
 *Figura 23. Portal de eventos SIGEV con el evento institucional "Encuentro de Directores DIEPO" finalizado, inscripciones cerradas, constancias descargables hasta el 21/02/2027 y la pieza gráfica "Encuentro de Rectores – Sedes Universitarias" (21, 22 y 23 de noviembre de 2026).*
 
-#### 4.15.2 Módulo de Registro de Visitantes (reemplazo de SICOVI)
+#### 4.17.2 Módulo de Registro de Visitantes (reemplazo de SICOVI)
 
 **Propósito estratégico:** reemplazar el Sistema de Información para el Control de Visitantes (SICOVI) y modernizar los procesos de **seguridad física de las instalaciones** de la Policía Nacional.
 
@@ -947,7 +1061,7 @@ El PSI **abrió el camino de la identidad digital reforzada** en la Institución
 
 *Figura 24. Interfaz del Sistema de Control de Visitantes con sesión del SI José Luis Estepa Ortiz (Grupo Desarrollo de Software, OFTIC – SUTIC – GUSOF) y las opciones de registro de entrada y salida de visitantes, recepción, reportes y anfitrión. Debe confirmarse si la captura corresponde al nuevo módulo o al SICOVI que este reemplaza (Anexo A.5).*
 
-#### 4.15.3 Equipo de trabajo y sustentación individual de aportes
+#### 4.17.3 Equipo de trabajo y sustentación individual de aportes
 
 **SI JOSE LUIS ESTEPA ORTIZ**. Rol: desarrollador de SIGEV y del módulo de Registro de Visitantes (único integrante relacionado en el insumo).
 
@@ -956,7 +1070,7 @@ El PSI **abrió el camino de la identidad digital reforzada** en la Institución
 - *Valor para el servicio:* gestión de eventos sin procesos manuales y fortalecimiento de la seguridad física de las instalaciones policiales a nivel nacional.
 - *Calificación solicitada:* **1.250 puntos**.
 
-#### 4.15.4 Balance del impacto del frente
+#### 4.17.4 Balance del impacto del frente
 
 Las dos soluciones son de **uso transversal para todas las unidades**. SIGEV ya demostró su adopción en eventos del nivel central, y el módulo de Registro de Visitantes moderniza un proceso de seguridad física con impacto directo en la protección de las instalaciones.
 
@@ -972,17 +1086,17 @@ El portafolio 2026 confirma que GUSOF es una **capacidad institucional estratég
 |---|---|
 | **Autonomía y soberanía tecnológica** | SIPLA reemplaza una plataforma comercial sin soporte. SIGAS se construyó sin contratación externa ni licenciamiento. En SINAR el conocimiento permanece en la Institución. SIPAZ quedó registrado como software a nombre de la Policía Nacional. |
 | **Modernización de plataformas heredadas** | SIEDCO (más de 23 años de antigüedad tecnológica, más de 40 millones de registros y 5 sistemas consolidados), la reingeniería de IRIS-P1, el reemplazo de SICOVI y la modernización de GESPO. |
-| **Seguridad de la información e identidad digital** | Doble factor en el PSI, primer sistema con IPD; 2FA en IRIS-P1 con OUD/PIP; acceso con IPD/2FA en SICOE; inicio de sesión único con SISEC en GESPO; auditoría integral en GESPO, IRIS-P1, SIGAS y SIPAZ. |
-| **Interoperabilidad** | SECAD (Antioquia Segura, RAPI-SOS con Android ELS, Premier One), SIPDE con plataformas institucionales y GESPO con SISEC y almacenamiento NAS. |
+| **Seguridad de la información e identidad digital** | Doble factor en el PSI, primer sistema con IPD; 2FA en IRIS-P1 con OUD/PIP; acceso con IPD/2FA en SICOE; inicio de sesión único con SISEC en GESPO; auditoría integral en GESPO, IRIS-P1, SIGAS y SIPAZ; remediación de vulnerabilidades y endurecimiento de AppPol (19/06/2026). |
+| **Interoperabilidad** | La PIP como plataforma de interoperabilidad institucional, con nuevas integraciones con la Registraduría Nacional del Estado Civil, el DAFP (más de 600.000 peticiones) y el Ministerio de Minas y Energía; SECAD (Antioquia Segura, RAPI-SOS con Android ELS, Premier One); AppPol con SIPDE y ArcGIS; SIPDE con plataformas institucionales; y GESPO con SISEC y almacenamiento NAS. |
 | **Estandarización y productividad** | Plantilla institucional Angular 21 / .NET 10, multibase de datos y con autoinstalador. |
 | **Eficiencia y rendimiento** | GESPO (de más de 30 segundos a centésimas de segundo), IRIS-P1 (Reporte General de más de 10 minutos a niveles operativos) y SIGAS (2 meses frente a 7 previstos). |
-| **Servicio al ciudadano y derechos** | SECAD (atención de emergencias), SIPDE (seguridad electoral), PPL (control de la custodia y seguimiento del hacinamiento) y SIPAZ (construcción de paz). |
+| **Servicio al ciudadano y derechos** | SECAD (atención de emergencias), SIPDE y AppPol (seguridad electoral), AppPol (Alerta Rosa para personas desaparecidas y medidas de protección por violencia de género), PIP (validación de inhabilidades por delitos sexuales en la vinculación estatal), PPL (control de la custodia y seguimiento del hacinamiento) y SIPAZ (construcción de paz). |
 | **Bienestar y talento humano** | SIBIE (turismo y recreación para las familias), SIPOR (Profesionales Oficiales de la Reserva) y EVA en el PSI (evaluación del desempeño). |
 | **Alineación estratégica** | El insumo de SIGAS vincula estos desarrollos con el Objetivo Estratégico OE6 (Resolución N.° 3409 de 2023), orientado a impulsar la transformación digital y la innovación. |
 
 ### 5.2 Cultura de innovación y capacidad de respuesta
 
-El portafolio muestra un rasgo distintivo: **una alta proporción de soluciones fue desarrollada por uno o dos funcionarios**. SIPDE, GESPO, SIEDCO, IRIS-P1, PPL, SIPLA, SIPOR, SIBIE, SIGEV y el módulo de Registro de Visitantes tuvieron un responsable individual. SIPAZ y PSI, equipos de dos personas. Esa relación entre recursos humanos y resultados, con productos de alcance nacional, es un indicador objetivo de productividad y compromiso que supera el cumplimiento ordinario del deber. La participación de funcionarios de todos los grados, de Patrullero a Teniente (y, según la relación de SINAR, Mayor), refleja además una cultura de innovación extendida en todo el grupo.
+El portafolio muestra un rasgo distintivo: **una alta proporción de soluciones fue desarrollada por uno o dos funcionarios**. SIPDE, GESPO, SIEDCO, IRIS-P1, PPL, SIPLA, SIPOR, SIBIE, SIGEV y el módulo de Registro de Visitantes tuvieron un responsable individual. SIPAZ, PSI y la PIP, equipos de dos personas. Esa relación entre recursos humanos y resultados, con productos de alcance nacional, es un indicador objetivo de productividad y compromiso que supera el cumplimiento ordinario del deber. La participación de funcionarios de todos los grados, de Patrullero a Teniente (y, según la relación de SINAR, Mayor), refleja además una cultura de innovación extendida en todo el grupo.
 
 ### 5.3 Proyección 2027
 
@@ -994,6 +1108,7 @@ A partir de lo reportado en los insumos, se identifican estas líneas de continu
 4. **Doble factor (IPD):** extenderlo a los demás sistemas de información institucionales, como se proyectó desde el PSI.
 5. **Plantilla institucional:** adoptarla como base de los nuevos desarrollos de GUSOF.
 6. **Medición del uso y del impacto:** replicar el tablero de uso y auditoría de IRIS-P1 en los demás sistemas, de modo que los informes futuros cuenten con métricas de adopción (usuarios activos, transacciones, tiempos de respuesta).
+7. **PIP:** consolidar el catálogo de servicios de interoperabilidad, ampliar las integraciones con entidades del Estado y medir su uso por servicio.
 
 ---
 
@@ -1001,19 +1116,19 @@ A partir de lo reportado en los insumos, se identifican estas líneas de continu
 
 ### 6.1 Conclusiones
 
-1. Durante la vigencia 2026, GUSOF entregó **18 soluciones tecnológicas** en 15 frentes de trabajo, con impacto en el servicio de policía, la información misional, la logística, la planeación, la gestión documental, las comunicaciones, el talento humano y el bienestar.
-2. Varios resultados están **cuantificados o fechados** en los insumos: 13.489 puestos de votación y 59.404 policías apoyados por SIPDE; más de 40 millones de registros modernizados en SIEDCO; 116 unidades en SISGE; producción de IRIS-P1 el 15-nov-2026, de SIPOR en noviembre y de SIGEV en septiembre; tiempos de respuesta reducidos de minutos o segundos a milisegundos en GESPO.
+1. Durante la vigencia 2026, GUSOF entregó **20 soluciones tecnológicas** en 17 frentes de trabajo, con impacto en el servicio de policía, la información misional, la logística, la planeación, la gestión documental, las comunicaciones, el talento humano y el bienestar.
+2. Varios resultados están **cuantificados o fechados** en los insumos: 13.489 puestos de votación y 59.404 policías apoyados por SIPDE; más de 600.000 peticiones a los servicios de la PIP para el DAFP; módulos de AppPol entregados entre abril y junio de 2026; más de 40 millones de registros modernizados en SIEDCO; 116 unidades en SISGE; producción de IRIS-P1 el 15-nov-2026, de SIPOR en noviembre y de SIGEV en septiembre; tiempos de respuesta reducidos de minutos o segundos a milisegundos en GESPO.
 3. El portafolio fortalece la **autonomía tecnológica** de la Policía Nacional: sustituye plataformas comerciales y heredadas, evita costos de licenciamiento y registra software a nombre de la Institución.
 4. La **seguridad de la información** avanzó de forma coordinada, con doble factor, identidad digital, inicio de sesión único y auditoría en varios sistemas.
-5. Valorado a tarifas de mercado de una casa de desarrollo de software externa, y con un año de soporte incluido, el esfuerzo de ingeniería de GUSOF en 2026 equivale a **cerca de 7.200 millones de pesos** (entre 4.600 y 9.600 millones según el escenario). Ese es el costo de contratación que la Institución evitó al desarrollar con su propio personal.
+5. Valorado a tarifas de mercado de una casa de desarrollo de software externa, y con un año de soporte incluido, el esfuerzo de ingeniería de GUSOF en 2026 equivale a **7.776 millones de pesos** (entre 4.977 y 10.368 millones según el escenario). Ese es el costo de contratación que la Institución evitó al desarrollar con su propio personal.
 6. Estos resultados **exceden el estándar de cumplimiento ordinario** asociado al cierre de 1.200 puntos. Constituyen un desempeño sobresaliente, de alto impacto institucional y debidamente sustentado.
 
 ### 6.2 Solicitud formal
 
 Con fundamento en lo expuesto, la Jefatura del Grupo de Desarrollo de Software de la OFTIC solicita respetuosamente al Área de Talento Humano y a las instancias encargadas del cierre de la evaluación del desempeño de la vigencia 2026:
 
-1. **Valorar y, de considerarlo procedente, otorgar una calificación de 1.250 puntos**, por encima del cierre ordinario de 1.200 puntos, a los **25 funcionarios** relacionados en la matriz de la sección 2.2, a criterio de la autoridad competente.
-2. **Considerar el valor económico generado para la Institución**, estimado en cerca de 7.200 millones de pesos (sección 3), como argumento central de esta solicitud.
+1. **Valorar y, de considerarlo procedente, otorgar una calificación de 1.250 puntos**, por encima del cierre ordinario de 1.200 puntos, a los **27 funcionarios** relacionados en la matriz de la sección 2.2, a criterio de la autoridad competente.
+2. **Considerar el valor económico generado para la Institución**, estimado en 7.776 millones de pesos (sección 3), como argumento central de esta solicitud.
 3. **Elevar, si se estima pertinente, este informe al mando superior** (Jefatura OFTIC y Dirección General) para su conocimiento y eventual aval, en atención al carácter institucional y nacional de los resultados.
 4. **Para el caso del suscrito**, Jefe de GUSOF, incluido en la relación por su participación directa en IRIS-P1 y SECAD, **encargar su valoración al superior jerárquico**, en garantía de objetividad e imparcialidad.
 5. **Tramitar las felicitaciones** que correspondan a los logros aquí documentados, entre ellas la felicitación especial solicitada en el insumo de IRIS-P1, como reconocimiento complementario dentro del balance de la vigencia.
@@ -1047,32 +1162,36 @@ Lugar y fecha: ______________________________
 
 | # | Archivo fuente (`insumos por sistema/`) | Soluciones documentadas | Funcionarios relacionados en el insumo | Imágenes (ruta en el informe) | Sección |
 |---|---|---|---|---|---|
-| 1 | `GESPO.docx` | GESPO | IT YEFERSON URREGO BEJARANO | `imagenes_informe/gespo/gespo-imagen1.jpg` a `gespo-imagen6.jpg` (6) | 4.2 |
-| 2 | `IRIS-P1.docx` | IRIS-P1 | TE KEHILOR ESTIC MARTINEZ PATIÑO | `imagenes_informe/iris-p1/iris-p1-imagen1.jpg`, `iris-p1-imagen2.jpg` (2) | 4.4 |
-| 3 | `Nueva plantilla de desarrollo de software Y SISGE Y SICOE.docx` | Plantilla institucional; SISGE; SICOE | IJ DYCK LOPEZ; IT FRANKLIN PUENTES; SI CRISTIAN RODRIGUEZ; PT WILSON LOPEZ | `imagenes_informe/plantilla-sisge-sicoe/plantilla-sisge-sicoe-imagen1.jpg` (SISGE), `plantilla-sisge-sicoe-imagen2.jpg` (SICOE) (2) | 4.11 |
-| 4 | `PPL.docx` | PPL | PT CARLOS SOTO VEGA | `imagenes_informe/ppl/ppl-imagen1.jpg` (1) | 4.6 |
-| 5 | `PSI.docx` | PSI (2FA IPD y EVA) | SI SANCHEZ CARDOZO ANDRES; PT MARIA CAMILA GOMAJOA | `imagenes_informe/psi/psi-imagen1.jpg` (1) | 4.14 |
-| 6 | `SECAD.docx` | SECAD | TE KEHILOR ESTIC MARTINEZ PATIÑO; IT DIEGO FERNANDO QUINTERO LOAIZA; SI BREINER DUVAN RODRIGUEZ LEAL | Ninguna | 4.5 |
-| 7 | `SIBIE.docx` | SIBIE (Turismo y Recreación) | IT JHON JAIRO RODRIGUEZ BECERRA | `imagenes_informe/sibie/sibie-imagen1.jpg` (1) | 4.13 |
-| 8 | `SIEDCO.docx` | SIEDCO | SI CRISTIAN RODRIGUEZ QUINTERO | Ninguna | 4.3 |
-| 9 | `SIGAS.docx` | SIGAS | IJ MARVIN MANUEL MARTINEZ SAMPAYO; IJ HEINAR ANDRES BERNAL PELAEZ; IT JHON JAIRO RODRIGUEZ BECERRA (el texto menciona 4 funcionarios) | `imagenes_informe/sigas/sigas-imagen1.jpg`, `sigas-imagen2.jpg` (2) | 4.9 |
-| 10 | `SIGEV Y SICOVI.docx` | SIGEV; módulo de Registro de Visitantes | SI JOSE LUIS ESTEPA ORTIZ | `imagenes_informe/sigev-sicovi/sigev-sicovi-imagen1.jpg` (SIGEV), `sigev-sicovi-imagen2.jpg` (visitantes) (2) | 4.15 |
-| 11 | `SINAR.docx` | SINAR | Ninguno en el texto. En la imagen 3: MY MAURO ESTEPHANO VIZCAINO RODRIGUEZ; IJ MARVIN MANUEL MARTINEZ SAMPAYO; IT JASON GALVIS CAMARGO; SI JOSE ALVARO GONZALEZ VELASQUEZ; SI DAVID ANCIZAR CIRO ALVAREZ; SI FABIAN ALBERTO BONILLA ASCENCIO; PT CRISTIAN ALEXANDER TORO SALAZAR | `imagenes_informe/sinar/sinar-imagen1.jpg` a `sinar-imagen3.jpg` (3) | 4.8 |
-| 12 | `SIPAZ.docx` | SIPAZ (fase 2) | IJ JOHN HENRY FANDIÑO CHAVES; SI RODRIGUEZ LEAL BREINER DUVAN | `imagenes_informe/sipaz/sipaz-imagen1.jpg`, `sipaz-imagen2.jpg` (2) | 4.7 |
-| 13 | `SIPDE.docx` | SIPDE | IT JOHN FREDDY CARVAJAL GUAJE | `imagenes_informe/sipde/sipde-imagen1.jpg` (1) | 4.1 |
-| 14 | `SIPLA.docx` | SIPLA | IT CARLOS HUMBERTO MEZA INFANTE | `imagenes_informe/sipla/sipla-imagen1.jpg` (1) | 4.10 |
-| 15 | `SIPOR.docx` | SIPOR | SI PUENTE ARIAS JULIAN JAVIER | Ninguna | 4.12 |
+| 1 | `GESPO.docx` | GESPO | IT YEFERSON URREGO BEJARANO | `imagenes_informe/gespo/gespo-imagen1.jpg` a `gespo-imagen6.jpg` (6) | 4.4 |
+| 2 | `IRIS-P1.docx` | IRIS-P1 | TE KEHILOR ESTIC MARTINEZ PATIÑO | `imagenes_informe/iris-p1/iris-p1-imagen1.jpg`, `iris-p1-imagen2.jpg` (2) | 4.6 |
+| 3 | `Nueva plantilla de desarrollo de software Y SISGE Y SICOE.docx` | Plantilla institucional; SISGE; SICOE | IJ DYCK LOPEZ; IT FRANKLIN PUENTES; SI CRISTIAN RODRIGUEZ; PT WILSON LOPEZ | `imagenes_informe/plantilla-sisge-sicoe/plantilla-sisge-sicoe-imagen1.jpg` (SISGE), `plantilla-sisge-sicoe-imagen2.jpg` (SICOE) (2) | 4.13 |
+| 4 | `PPL.docx` | PPL | PT CARLOS SOTO VEGA | `imagenes_informe/ppl/ppl-imagen1.jpg` (1) | 4.8 |
+| 5 | `PSI.docx` | PSI (2FA IPD y EVA) | SI SANCHEZ CARDOZO ANDRES; PT MARIA CAMILA GOMAJOA | `imagenes_informe/psi/psi-imagen1.jpg` (1) | 4.16 |
+| 6 | `SECAD.docx` | SECAD | TE KEHILOR ESTIC MARTINEZ PATIÑO; IT DIEGO FERNANDO QUINTERO LOAIZA; SI BREINER DUVAN RODRIGUEZ LEAL | Ninguna | 4.7 |
+| 7 | `SIBIE.docx` | SIBIE (Turismo y Recreación) | IT JHON JAIRO RODRIGUEZ BECERRA | `imagenes_informe/sibie/sibie-imagen1.jpg` (1) | 4.15 |
+| 8 | `SIEDCO.docx` | SIEDCO | SI CRISTIAN RODRIGUEZ QUINTERO | Ninguna | 4.5 |
+| 9 | `SIGAS.docx` | SIGAS | IJ MARVIN MANUEL MARTINEZ SAMPAYO; IJ HEINAR ANDRES BERNAL PELAEZ; IT JHON JAIRO RODRIGUEZ BECERRA (el texto menciona 4 funcionarios) | `imagenes_informe/sigas/sigas-imagen1.jpg`, `sigas-imagen2.jpg` (2) | 4.11 |
+| 10 | `SIGEV Y SICOVI.docx` | SIGEV; módulo de Registro de Visitantes | SI JOSE LUIS ESTEPA ORTIZ | `imagenes_informe/sigev-sicovi/sigev-sicovi-imagen1.jpg` (SIGEV), `sigev-sicovi-imagen2.jpg` (visitantes) (2) | 4.17 |
+| 11 | `SINAR.docx` | SINAR | Ninguno en el texto. En la imagen 3: MY MAURO ESTEPHANO VIZCAINO RODRIGUEZ; IJ MARVIN MANUEL MARTINEZ SAMPAYO; IT JASON GALVIS CAMARGO; SI JOSE ALVARO GONZALEZ VELASQUEZ; SI DAVID ANCIZAR CIRO ALVAREZ; SI FABIAN ALBERTO BONILLA ASCENCIO; PT CRISTIAN ALEXANDER TORO SALAZAR | `imagenes_informe/sinar/sinar-imagen1.jpg` a `sinar-imagen3.jpg` (3) | 4.10 |
+| 12 | `SIPAZ.docx` | SIPAZ (fase 2) | IJ JOHN HENRY FANDIÑO CHAVES; SI RODRIGUEZ LEAL BREINER DUVAN | `imagenes_informe/sipaz/sipaz-imagen1.jpg`, `sipaz-imagen2.jpg` (2) | 4.9 |
+| 13 | `SIPDE.docx` | SIPDE | IT JOHN FREDDY CARVAJAL GUAJE | `imagenes_informe/sipde/sipde-imagen1.jpg` (1) | 4.2 |
+| 14 | `SIPLA.docx` | SIPLA | IT CARLOS HUMBERTO MEZA INFANTE | `imagenes_informe/sipla/sipla-imagen1.jpg` (1) | 4.12 |
+| 15 | `SIPOR.docx` | SIPOR | SI PUENTE ARIAS JULIAN JAVIER | Ninguna | 4.14 |
+| 16 | `PIP.docx` | PIP | IJ MARVIN MANUELA MARTINEZ SAMPAYO; PT CRISTIAN ALEXANDER TORO SALAZAR | Ninguna | 4.1 |
+| 17 | `APP MOBIL APPPOL.docx` | AppPol | SI ALVARO GONZALEZ; SI RUIZ SALINAS JHON FERNANDO; SI VICTOR HUGO TANGARIFE OSPINA; PT LOPEZ DE ALBA WILSON | Ninguna | 4.3 |
+
+La carpeta contiene además `~$PIP.docx` (162 bytes), un archivo temporal que Word crea mientras un documento está abierto. No es un insumo y no se tuvo en cuenta.
 
 ### A.2 Control de completitud
 
 | Control | Encontrado en los insumos | Incluido en el informe | Estado |
 |---|:-:|:-:|:-:|
-| Archivos de insumo | 15 | 15 | Completo |
-| Soluciones o sistemas documentados | 18 | 18 | Completo |
-| Funcionarios únicos | 25 (26 si "SI Cristian Rodriguez" no es el SI Cristian Rodriguez Quintero) | 25, todos en la matriz 3.3 y en su sección de sistema | Completo, con 1 identidad por validar |
-| Participaciones funcionario-solución | 39 | 39 | Completo |
+| Archivos de insumo | 17 (más 1 archivo temporal de Word, excluido) | 17 | Completo |
+| Soluciones o sistemas documentados | 20 | 20 | Completo |
+| Funcionarios únicos | 27 (hasta 30 si alguna de las tres identidades asumidas corresponde a otra persona) | 27, todos en la matriz 2.2 y en su sección de sistema | Completo, con 3 identidades por validar |
+| Participaciones funcionario-solución | 45 | 45 | Completo |
 | Imágenes incrustadas en los insumos | 24 | 24 (Figuras 1 a 24) | Completo |
-| Funcionarios con participación en varias soluciones | 9: TE Martínez Patiño, SI Rodríguez Leal, IT Rodríguez Becerra, IJ Martínez Sampayo, SI Estepa Ortiz, IJ Dyck López, IT Franklin Puentes, SI Cristian Rodríguez (Quintero) y PT Wilson López | 9 consolidados sin duplicar el conteo | Completo |
+| Funcionarios con participación en varias soluciones | 11: TE Martínez Patiño, SI Rodríguez Leal, IT Rodríguez Becerra, IJ Martínez Sampayo, SI Estepa Ortiz, IJ Dyck López, IT Franklin Puentes, SI Cristian Rodríguez (Quintero), PT Wilson López de Alba, SI José Álvaro González Velásquez y PT Cristian Alexander Toro Salazar | 11 consolidados sin duplicar el conteo | Completo |
 
 ### A.3 Tratamiento y confirmación de las rutas de imágenes
 
@@ -1097,7 +1216,11 @@ Lugar y fecha: ______________________________
 | SI SANCHEZ CARDOZO ANDRES (PSI) | SI ANDRES SANCHEZ CARDOZO | Orden nombres – apellidos |
 | SI PUENTE ARIAS JULIAN JAVIER (SIPOR) | SI JULIAN JAVIER PUENTE ARIAS | Orden nombres – apellidos |
 | SI RODRIGUEZ LEAL BREINER DUVAN (SIPAZ) | SI BREINER DUVAN RODRIGUEZ LEAL | Orden nombres – apellidos; se unifica con SECAD |
-| "ij dyck lopez, it franklin puentes, si Cristian Rodriguez, Pt Wilson Lopez" | IJ DYCK LOPEZ; IT FRANKLIN PUENTES; SI CRISTIAN RODRIGUEZ (QUINTERO); PT WILSON LOPEZ | Mayúsculas institucionales; nombres incompletos en el insumo |
+| "ij dyck lopez, it franklin puentes, si Cristian Rodriguez, Pt Wilson Lopez" | IJ DYCK LOPEZ; IT FRANKLIN PUENTES; SI CRISTIAN RODRIGUEZ (QUINTERO); PT WILSON LOPEZ DE ALBA | Mayúsculas institucionales; nombres incompletos en el insumo; el apellido completo del PT López se toma del insumo de AppPol |
+| IJ MARVIN MANUELA MARTINEZ SAMPAYO (PIP) | IJ MARVIN MANUEL MARTINEZ SAMPAYO | Probable error de digitación; se unifica con SIGAS y SINAR |
+| SI ALVARO GONZALEZ (AppPol) | SI JOSE ALVARO GONZALEZ VELASQUEZ | Nombre abreviado; se unifica con SINAR (por validar) |
+| SI RUIZ SALINAS JHON FERNANDO (AppPol) | SI JHON FERNANDO RUIZ SALINAS | Orden nombres – apellidos |
+| PT LOPEZ DE ALBA WILSON (AppPol) | PT WILSON LOPEZ DE ALBA | Orden nombres – apellidos; se unifica con el "Pt Wilson Lopez" de la Plantilla (por validar) |
 | TE KEHILOR ESTIC MARTINEZ PATIÑO | TE KEHILOR ESTIC MARTÍNEZ PATIÑO | Se acoge la grafía con tilde indicada por la Jefatura |
 
 Los demás nombres se transcriben tal como figuran en los insumos, sin agregar tildes. La ortografía oficial debe validarse contra el sistema de información de talento humano.
@@ -1109,43 +1232,51 @@ Los demás nombres se transcriben tal como figuran en los insumos, sin agregar t
 1. **SINAR, equipo sin relación en el texto:** los 7 integrantes se tomaron de una tabla en imagen dentro del insumo (Figura 15). Hay que confirmar que esa tabla corresponde al equipo de SINAR, precisar el rol de cada uno y explicar la numeración no consecutiva de la tabla (1, 2, 1, 2, 3, 4, 5).
 2. **SINAR, presencia de un Mayor:** la tabla incluye a un MY (MAURO ESTEPHANO VIZCAINO RODRIGUEZ), de grado superior al del Jefe de GUSOF. Debe validarse su vinculación a GUSOF y si su evaluación corresponde a esta Jefatura.
 3. **SIGAS, cuarto integrante:** el insumo menciona "4 funcionarios", pero solo relaciona a 3. Debe identificarse al cuarto para no omitirlo.
-4. **Plantilla, SISGE y SICOE, nombres incompletos:** "IJ DYCK LOPEZ", "IT FRANKLIN PUENTES" y "PT WILSON LOPEZ" carecen del nombre completo. La pantalla de SISGE muestra el usuario "dyck.lopez", lo que corrobora la participación del IJ López.
-5. **Identidad de "SI Cristian Rodriguez":** se asumió que es el SI CRISTIAN RODRIGUEZ QUINTERO de SIEDCO. Si no lo fuera, el total de funcionarios únicos sería 26 y faltaría su nombre completo.
-6. **PT CARLOS SOTO VEGA:** la captura de PPL (Figura 10) muestra "PT SOTO VEGA CARLOS FAVIAN". Debe confirmarse el segundo nombre.
-7. **PT MARIA CAMILA GOMAJOA:** solo figura un apellido.
-8. **Firmante beneficiario:** el Jefe de GUSOF firma el informe y figura entre los beneficiarios. Se recomienda que su valoración la haga el superior jerárquico (sección 6.2, numeral 4).
-9. **Cobertura del grupo:** el informe cubre a los 25 funcionarios identificados en los insumos. Si GUSOF tiene integrantes que no aparecen en ningún insumo, no están incluidos en esta solicitud.
+4. **Plantilla, SISGE y SICOE, nombres incompletos:** "IJ DYCK LOPEZ" e "IT FRANKLIN PUENTES" carecen del nombre completo. La pantalla de SISGE muestra el usuario "dyck.lopez", lo que corrobora la participación del IJ López.
+5. **Identidad de "SI Cristian Rodriguez" (Plantilla):** se asumió que es el SI CRISTIAN RODRIGUEZ QUINTERO de SIEDCO. Si no lo fuera, habría un funcionario más y faltaría su nombre completo.
+6. **Identidad de "Pt Wilson Lopez" (Plantilla) y "PT LOPEZ DE ALBA WILSON" (AppPol):** se asumió que son la misma persona, el PT WILSON LOPEZ DE ALBA. Debe confirmarse.
+7. **Identidad de "SI ALVARO GONZALEZ" (AppPol):** se asumió que es el SI JOSE ALVARO GONZALEZ VELASQUEZ de SINAR. Si no lo fuera, habría un funcionario más y faltaría su nombre completo.
+8. **PIP, autoría en primera persona:** el insumo está escrito por quien se identifica como "administrador y desarrollador de la PIP", sin decir cuál de los dos integrantes es. Conviene precisarlo, junto con el rol del otro integrante.
+9. **PIP, nombre "MANUELA":** el insumo relaciona a "IJ MARVIN MANUELA MARTINEZ SAMPAYO". Se transcribió MANUEL, como figura en SIGAS y en SINAR, por tratarse con toda probabilidad de un error de digitación.
+10. **PT CARLOS SOTO VEGA:** la captura de PPL (Figura 10) muestra "PT SOTO VEGA CARLOS FAVIAN". Debe confirmarse el segundo nombre.
+11. **PT MARIA CAMILA GOMAJOA:** solo figura un apellido.
+12. **Firmante beneficiario:** el Jefe de GUSOF firma el informe y figura entre los beneficiarios. Se recomienda que su valoración la haga el superior jerárquico (sección 6.2, numeral 4).
+13. **Cobertura del grupo:** el informe cubre a los 27 funcionarios identificados en los insumos. Si GUSOF tiene integrantes que no aparecen en ningún insumo, no están incluidos en esta solicitud.
 
 **b) Estado de producción y fechas**
 
-10. **Sin fecha de puesta en producción en el insumo:** SIEDCO, SECAD, PPL, SIPAZ (fase 2), SINAR, SIPLA, SISGE, SICOE, SIBIE (módulo de Turismo y Recreación) y PSI (2FA y EVA). Aportar la fecha o el control de cambios fortalecería el sustento.
-11. **SIGAS no está en producción:** está en pruebas finales y pendiente de los trámites del Procedimiento 1DT-PR-0017. Si sale a producción antes del cierre, conviene actualizar el informe.
-12. **Módulo de Registro de Visitantes:** el insumo usa tiempo futuro ("podrá ser utilizado", "contribuirá"). Debe confirmarse si ya está en producción.
-13. **GESPO:** el plan de modernización registra un 68 % de avance. Las entregas funcionales sí están fechadas en 2026.
+14. **Sin fecha de puesta en producción en el insumo:** SIEDCO, SECAD, PPL, SIPAZ (fase 2), SINAR, SIPLA, SISGE, SICOE, SIBIE (módulo de Turismo y Recreación), PSI (2FA y EVA) y las tres integraciones de la PIP. Aportar la fecha o el control de cambios fortalecería el sustento.
+15. **SIGAS no está en producción:** está en pruebas finales y pendiente de los trámites del Procedimiento 1DT-PR-0017. Si sale a producción antes del cierre, conviene actualizar el informe.
+16. **Módulo de Registro de Visitantes:** el insumo usa tiempo futuro ("podrá ser utilizado", "contribuirá"). Debe confirmarse si ya está en producción.
+17. **GESPO:** el plan de modernización registra un 68 % de avance. Las entregas funcionales sí están fechadas en 2026.
+18. **AppPol:** el "100 % de avance" se refiere al plan del primer semestre de 2026. El módulo Alerta Rosa figura como "finalizado" el 29/05/2026; conviene confirmar la fecha de su publicación en producción.
 
 **c) Cifras e inconsistencias de los insumos**
 
-14. **SIPLA, cifra de costos:** el insumo afirma que los costos recurrentes de contratación, licenciamiento y soporte se estiman "en más de $100.000 millones anuales únicamente por la disponibilidad del servicio". Por su magnitud, la cifra **no se citó en el cuerpo del informe** hasta validarla con un soporte formal (contrato, estudio de mercado o certificación financiera). Es posible que se trate de un error de digitación.
-15. **GESPO, sigla inconsistente:** el insumo menciona "Reportes GESCOV/Planes AppPol" y, más adelante, "planes GESCOP/TAMIR". Debe confirmarse la sigla correcta.
-16. **SIGEV, frase incompleta:** el insumo dice "la Dirección de Educación Policial en el Encuentro de Directores DIEPO de" sin completar la frase. La captura (Figura 23) muestra además una pieza "Encuentro de Rectores – Sedes Universitarias (21 a 23 de noviembre de 2026)". Debe precisarse el nombre y la fecha del evento.
-17. **Captura de visitantes (Figura 24):** muestra la marca "SICOVI – Oficina de Telemática". Debe confirmarse si corresponde al nuevo módulo o al sistema heredado.
-18. **SIPLA, módulos "Sin acceso":** en la Figura 18, 10 de los 14 módulos aparecen como "Sin acceso". Debe aclararse si se debe al perfil del usuario de la captura o a módulos aún no habilitados.
-19. **Arquitectura no descrita:** SIPDE, PPL y SIPOR no describen su arquitectura tecnológica. Incluirla fortalecería el sustento técnico.
+19. **SIPLA, cifra de costos:** el insumo afirma que los costos recurrentes de contratación, licenciamiento y soporte se estiman "en más de $100.000 millones anuales únicamente por la disponibilidad del servicio". Por su magnitud, la cifra **no se citó en el cuerpo del informe** hasta validarla con un soporte formal (contrato, estudio de mercado o certificación financiera). Es posible que se trate de un error de digitación.
+20. **GESPO, sigla inconsistente:** el insumo menciona "Reportes GESCOV/Planes AppPol" y, más adelante, "planes GESCOP/TAMIR". El insumo de AppPol también usa "GESCOV", lo que sugiere que esa es la sigla correcta y que "GESCOP" es un error de digitación. Debe confirmarse.
+21. **PIP, alcance de las 600.000 peticiones:** el insumo presenta la cifra en el párrafo del DAFP y así se interpretó en este informe. Conviene precisar si corresponde solo a esos servicios o a todas las integraciones, y el periodo de medición.
+22. **PIP, sustento legal del intercambio:** la integración con la Registraduría incluye información sobre identificación de menores de edad, estado civil y cónyuges. El insumo indica que opera "dentro del marco legal aplicable". Antes de una difusión amplia, se recomienda citar el convenio o la norma que habilita el intercambio.
+23. **SIGEV, frase incompleta:** el insumo dice "la Dirección de Educación Policial en el Encuentro de Directores DIEPO de" sin completar la frase. La captura (Figura 23) muestra además una pieza "Encuentro de Rectores – Sedes Universitarias (21 a 23 de noviembre de 2026)". Debe precisarse el nombre y la fecha del evento.
+24. **Captura de visitantes (Figura 24):** muestra la marca "SICOVI – Oficina de Telemática". Debe confirmarse si corresponde al nuevo módulo o al sistema heredado.
+25. **SIPLA, módulos "Sin acceso":** en la Figura 18, 10 de los 14 módulos aparecen como "Sin acceso". Debe aclararse si se debe al perfil del usuario de la captura o a módulos aún no habilitados.
+26. **Arquitectura no descrita:** SIPDE, PPL, SIPOR y la PIP no describen su arquitectura tecnológica. En el caso de la PIP, por ejemplo, faltan los mecanismos de autenticación y la tecnología de la plataforma. Incluirla fortalecería el sustento técnico.
 
 **d) Evidencia visual faltante**
 
-20. **Sin imágenes:** SECAD, SIEDCO y SIPOR, y la plantilla institucional no tiene imagen propia. Se sugiere incorporar capturas o diagramas de arquitectura o de integración.
+27. **Sin imágenes:** SECAD, SIEDCO, SIPOR, la PIP y AppPol no traen imágenes, y la plantilla institucional no tiene imagen propia. Se sugiere incorporar capturas, el catálogo de servicios de la PIP o diagramas de arquitectura o de integración.
 
 **e) Valoración económica (sección 3)**
 
-21. **Dedicación supuesta:** el cálculo supone 10 meses efectivos de dedicación al desarrollo por funcionario. Conviene contrastarlo con registros de tiempo, novedades administrativas (vacaciones, comisiones, cursos) y con el rol de quienes tienen funciones de mando (TE Martínez Patiño y MY Vizcaíno Rodríguez).
-22. **Tarifa y TRM:** la tarifa base (150.000 COP/hora) proviene de referencias públicas de mercado y la conversión usa una TRM redondeada de 4.000 COP/USD. Se recomienda validarlas con al menos dos cotizaciones de casas de software o con el área financiera, y actualizar la TRM a la fecha de firma.
-23. **Personas incluidas:** el cálculo usa los 25 funcionarios identificados. No incluye al cuarto integrante de SIGAS; si se identifica, el valor aumenta en unos 288 millones de pesos (escenario base).
-24. **Reparto por frente:** cuando un funcionario participó en varios frentes, sus horas se repartieron por partes iguales. Con registros de tiempo reales, la distribución de la tabla 3.4 puede cambiar, pero no el total.
+28. **Dedicación supuesta:** el cálculo supone 10 meses efectivos de dedicación al desarrollo por funcionario. Conviene contrastarlo con registros de tiempo, novedades administrativas (vacaciones, comisiones, cursos) y con el rol de quienes tienen funciones de mando (TE Martínez Patiño y MY Vizcaíno Rodríguez).
+29. **Tarifa y TRM:** la tarifa base (150.000 COP/hora) proviene de referencias públicas de mercado y la conversión usa una TRM redondeada de 4.000 COP/USD. Se recomienda validarlas con al menos dos cotizaciones de casas de software o con el área financiera, y actualizar la TRM a la fecha de firma.
+30. **Personas incluidas:** el cálculo usa los 27 funcionarios identificados. No incluye al cuarto integrante de SIGAS. Cada funcionario adicional que se confirme, ya sea el cuarto de SIGAS o alguna de las identidades asumidas en los puntos 5 a 7 que resulte ser otra persona, aumenta el valor en unos 288 millones de pesos (escenario base).
+31. **Reparto por frente:** cuando un funcionario participó en varios frentes, sus horas se repartieron por partes iguales. Con registros de tiempo reales la distribución de la tabla 3.4 puede cambiar, pero no el total. Por ejemplo, si uno de los integrantes de la PIP se dedica a tiempo completo a administrarla, el valor de ese frente sería mayor que el indicado.
 
 **f) Manejo de datos personales y publicidad del repositorio**
 
-25. **Repositorio público:** el repositorio donde reposan los insumos y este informe es **público**. Los archivos .docx originales, en especial `GESPO.docx`, `SIGAS.docx` y `SINAR.docx`, contienen datos personales sin anonimizar: cédulas, IMEI, celulares y fotografías de funcionarios, así como nombres de funcionarios que no son de GUSOF. Se recomienda **cambiar el repositorio a privado** o retirar esos archivos, conforme a la política de seguridad de la información institucional.
+32. **Repositorio público:** el repositorio donde reposan los insumos y este informe es **público**. Los archivos .docx originales, en especial `GESPO.docx`, `SIGAS.docx` y `SINAR.docx`, contienen datos personales sin anonimizar: cédulas, IMEI, celulares y fotografías de funcionarios, así como nombres de funcionarios que no son de GUSOF. Se recomienda **cambiar el repositorio a privado** o retirar esos archivos, conforme a la política de seguridad de la información institucional.
+33. **Archivo temporal:** `insumos por sistema/~$PIP.docx` es un archivo de bloqueo que Word crea mientras un documento está abierto. No es un insumo y puede eliminarse del repositorio.
 
 ### A.6 Métricas sugeridas para fortalecer el sustento
 
@@ -1153,6 +1284,8 @@ Ninguna de estas cifras figura en los insumos. Se sugiere incorporarlas **solo s
 
 | Sistema | Métrica sugerida |
 |---|---|
+| PIP | Servicios expuestos y consumidos, entidades conectadas y peticiones por servicio y por periodo |
+| AppPol | Usuarios activos; reportes de Alerta Rosa; uso del módulo electoral el 21/06/2026 |
 | GESPO | Número de unidades y CAI que usan la minuta digital; minutas generadas en 2026 |
 | IRIS-P1 | Usuarios activos y depurados según el tablero de uso y auditoría |
 | SIEDCO | Usuarios migrados; vulnerabilidades mitigadas; fecha de salida a producción |
